@@ -58,18 +58,23 @@ convention for this file is:
     
 ssh access to the DAC data server is provided to NCEI. The NCEI archiving process is as follows:
 
-1. Look for the archival package described [above](#background).  The aggregated ncCF.nc3.nc file and the .md5 file must
-be present.
-2. If the package has not been previously archived by NCEI, the file pair is copied to NCEI servers and the md5 is
-examined to ensure completeness. Assuming all is good, the data set is archived and assigned a permanent accession
-number that identifies the NCEI data data set.
-3. If a data set has been previously archived by NCEI, the md5 sum (DATASET.ncCF.nc3.nc.md5) is compared to the previous
-md5 sum at NCEI.  If the md5 sums differ, it is assumed that changes have been made to the data set metadata and the new
-archival package is archvied by NCEI under the same accession number, but the new package is added as a separate entry. 
-This provides a versioning of the same data set that preserves the processing history of the data set.
+1. NCEI logs into the DAC production server via ssh
+2. Archival packages are contained in:
+  
+        /home/ncei/archive
+
+3. An archive package consists of
+    - An aggregated NetCDF file (DATASET_ID.ncCF.nc3.nc)
+    - An file containing the md5 hash of the NetCDF file
+4. New archival packages are transferred to NCEI and the md5 is recalculated after transfer.  These 2 hashes are compared to ensure successful transfer of the NetCDF file.
+5. For existing NCEI accessions, the md5 hash is compared to the one currently at NCEI to determine if the file contents have changed.  Typical changes include:
+    - Addition of new or modification of existing metadata
+    - Additional profiles added to the aggregation
+
+    If the md5's match up, there is no new data in the archival package.  If the md5's don't match up, it is assumed that the contents of the package have changed.  The new archival package is transferred to NCEI and the accession is updated with version 2 (or 3, 4, etc.) of the data set. This provides a versioning of the same data set that preserves the processing history of the data set.
 
 # Existing Issues
-
+ 
 1. __No archival packages have been created since July 20, 2022.__
 2. Archival packages continue to be created by the DAC regardless of whether the data set metadata has changed or not.
 It appears that the data sets is re-aggregated and a new md5 sum is created every 2 hours at 20 minutes past the hour.
