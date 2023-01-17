@@ -75,7 +75,7 @@ ssh access to the DAC data server is provided to NCEI. The NCEI archiving proces
 
 # Existing Issues
  
-1. __No archival packages have been created since July 20, 2022.__
+1. __No archival packages have been created since July 20, 2022.__ However, new md5 hashes continue to be created for existing packages.  Does this mean that NCEI will view this as a new archival package and update the existing accessions with the same data set but version 2, 3, 4, etc.?
 2. Archival packages continue to be created by the DAC regardless of whether the data set metadata has changed or not.
 It appears that the data sets is re-aggregated and a new md5 sum is created every 2 hours at 20 minutes past the hour.
 Does this mean that NCEI will archive each of these new data sets since they appear to be different from the previous
