@@ -70,11 +70,12 @@ This provides a versioning of the same data set that preserves the processing hi
 
 # Existing Issues
 
-1. Archival packages continue to be created by the DAC regardless of whether the data set metadadta has changed or not.
+1. __No archival packages have been created since July 20, 2022.__
+2. Archival packages continue to be created by the DAC regardless of whether the data set metadata has changed or not.
 It appears that the data sets is re-aggregated and a new md5 sum is created every 2 hours at 20 minutes past the hour.
 Does this mean that NCEI will archive each of these new data sets since they appear to be different from the previous
 data set md5?
-2. If a data set fails the compliance check, there is no automated process for creating an archival package after the
+3. If a data set fails the compliance check, there is no automated process for creating an archival package after the
 data set has been corrected using extra_atts.json.
 
 # Proposed Fixes
