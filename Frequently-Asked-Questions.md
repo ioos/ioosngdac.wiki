@@ -12,8 +12,8 @@ Answers to the most commonly asked questions and issues regarding data set regis
 
 #### Q: How/to whom should I ask questions that are not answered here?
 
-- Send an email to the [Glider DAC administration team](glider.dac.support@noaa.gov). These emails are monitored by a group of team members and will likely result in the quickest response.
-- Send an email to [John Kerfoot (Glider DAC support lead)](kerfoot@marine.rutgers.edu). I try respond to emails the same day, but not always.
+- Send an email to the [Glider DAC administration team](mailto:glider.dac.support@noaa.gov). These emails are monitored by a group of team members and will likely result in the quickest response.
+- Send an email to [John Kerfoot (Glider DAC support lead)](mailto:kerfoot@marine.rutgers.edu). I try respond to emails the same day, but not always.
 - Call my mobile number (send me an email and I will provide it). This is the fastest way to get a hold of me for support questions or issues.
 
 ## Account Registration
