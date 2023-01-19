@@ -33,21 +33,29 @@ You will be contacted by a member of the DAC administration team once the accoun
 
 While anyone can request a data provider account, we strongly recommend a single, group wide, user account for submitting data sets that should not be tied to an individual person.
 
+[Top &#94;](#frequently-asked-questions)
+
 ## Log In Problems
 
 #### Q: I am unable to log in with the username and temporary password assigned to me.
 
 We periodically have issues with the log in system that result in a 'Failed to Log In' message.  If you encounter this issue, [contact us](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and we will work with you to fix this issue as fast as possible.
 
+[Top &#94;](#frequently-asked-questions)
+
 #### Q: I am unable to log into the ftp server and push files to the DAC.
 
 This is most likely due to a failure in creating the data provider parent directory on the ftp server during account registration. [Let us know if you encounter this problem](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and we will manually create this directory. You will then be able to log into the ftp server and push files.
+
+[Top &#94;](#frequently-asked-questions)
 
 ## Data Set Status
 
 #### Q: How do I monitor the status of a data set that I have submitted to the DAC?
 
 The status of all data sets submitted to the DAC can be monitored via the [IOOS Glider DAC data set status page](https://gliders.ioos.us/status/datasets/). These pages display data set status, metadata and NCEI accession status for each registered data set. You can also see missing/orphaned data sets and diagnose [potential reasons](https://github.com/ioos/ioosngdac/wiki/#q-i-have-registered-a-data-set-but-has-not-showed-up-on-the-erddap-server-or-the-data-set-status-page) that a data set may be missing from the DAC.
+
+[Top &#94;](#frequently-asked-questions)
 
 #### Q: I have registered a data set, but has not showed up on the [ERDDAP server](https://gliders.ioos.us/erddap/info/index.html?page=1&itemsPerPage=1000) or the [data set status page](https://gliders.ioos.us/status/datasets/).
 
@@ -61,6 +69,8 @@ This is typically caused by one or more of the following issues:
 
 [Contact the DAC administration support team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) to follow up. We will diagnose (and fix, if applicable on our end) the problem and suggest corrective measures. We strongly recommend checking the compliance of one or more NetCDF files, prior to uploading them via the ftp server, with the [IOOS NetCDF compliance checker web application](https://compliance.ioos.us/index.html) or [command line utility](https://github.com/ioos/compliance-checker). Make sure to specify that you want to check compliance against the [U.S. IOOS Glider DAC specification](https://ioos.github.io/ioosngdac/ngdac-netcdf-file-format-version-2.html).
 
+[Top &#94;](#frequently-asked-questions)
+
 #### Q: I registered a data set but the glider was ultimately not deployed.  How do I delete the deployment?
 
 You can delete a previously registered deployment using the following process:
@@ -71,21 +81,29 @@ You can delete a previously registered deployment using the following process:
 
 It will take some time for the delete event to propagate it's way through the system (registration page, ERDDAP data set and data set status page entry), so be patient.  If the deployment is still visible 24 hours after it was deleted, [contact the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and we will ensure it is removed.
 
+[Top &#94;](#frequently-asked-questions)
+
 ## WMO IDs and GTS
 
 #### Q: How do I obtain a WMO ID for my glider so that my data set can be released to the [Global Telecommunication System (GTS)](https://public.wmo.int/en/programmes/global-telecommunication-system)?
 
 Recent changes to the WMO ID rules specify that a single WMO ID may be used to identify a glider regardless of the WMO region it was deployed in. So, if you have already acquired a WMO ID for a glider, that WMO ID can be used for future deployments of that glider anywhere in the world.  If you do not have a WMO ID for a specific glider, you can request one by [contacting the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and providing the [required information](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions/_edit#q-how-do-i-become-a-registered-data-provider-to-the-us-ioos-glider-data-assembly-center).
 
+[Top &#94;](#frequently-asked-questions)
+
 #### Q: How can I have profiles from my data set released to the [Global Telecommunication System (GTS)](https://public.wmo.int/en/programmes/global-telecommunication-system)?
 
 A WMO ID, used to identify the glider/platform, is required for all observations released on the GTS. The WMO id must be specified in the __wmo_id/wmo_platform_code__ global attribute and have the __gts_ingest__ global attribute to to "True".
+
+[Top &#94;](#frequently-asked-questions)
 
 ## NCEI Archiving
 
 #### Q: What is an NCEI accession record?
 
 IOOS has partnered with the [National Center for Environmental Information (NCEI)](https://www.ncei.noaa.gov/) to provide permanent archival packages of all data sets submitted to the DAC. An archival package provides a permanent location for all versions of the data set (real-time, delayed-mode and modified data sets). Each data set is assigned a unique accession number, similar to to DOI, that is a permanent link to the data set.
+
+[Top &#94;](#frequently-asked-questions)
 
 #### Q: How do I find the NCEI archived data set record?
 
@@ -98,3 +116,5 @@ Data sets are archived __only__ if the following requirement have been met:
 Please [contact the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) if you feel that all 3 of these requirements have been met.
 
 Assuming these 3 requirements are met, you can use the [IOOS Glider DAC Accession Records Catalog](https://gliders.ioos.us/status/datasets/ncei/?page=1) to search for the accession records for a given __datasetID__, partial __datasetID__, data provider, or glider call sign.
+
+[Top &#94;](#frequently-asked-questions)
