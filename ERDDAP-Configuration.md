@@ -1,4 +1,4 @@
-# ERDDAP Server Configuration
+> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **ERDDAP Configuration**
 
 Documentation on the [DAC ERDDAP server](https://dev-gliders.ioos.us/erddap/index.html) configuration.
 
