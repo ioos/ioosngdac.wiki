@@ -1,4 +1,4 @@
-> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **Frequently Asked Question**
+> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **Frequently Asked Questions**
 
 Answers to the most commonly asked questions and issues regarding data set registration, accessibility and archiving.
 
