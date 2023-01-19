@@ -6,7 +6,7 @@ Answers to the most commonly asked questions and issues regarding data set regis
 
 - [Account Registration](#account-registration)
 - [Log In Problems](#log-in-problems)
-- [Data Set Status](#dataset-status)
+- [Data Set Status](#data-set-status)
 - [WMO IDs and GTS](#wmo-ids-and-gts)
 - [NCEI Archiving](#ncei-archiving)
 
