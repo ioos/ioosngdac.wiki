@@ -6,7 +6,7 @@ Documentation on the design and implementation of the U.S. IOOS National Glider 
 - [Compliance](https://github.com/ioos/ioosngdac/wiki/Data-Set-Compliance)
 - [ERDDAP](https://github.com/ioos/ioosngdac/wiki/ERDDAP-Configuration)
 - [Data Set Quality Control](https://github.com/ioos/ioosngdac/wiki/Data-Set-Quality-Control)
-- [Data Pathways](#https://github.com/ioos/ioosngdac/wiki/End-to-End-Dataflow)
+- [Data Pathways](https://github.com/ioos/ioosngdac/wiki/End-to-End-Dataflow)
 
 
 
