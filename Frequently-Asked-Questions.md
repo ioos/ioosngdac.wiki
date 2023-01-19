@@ -63,6 +63,10 @@ Please [contact the DAC administration team](https://github.com/ioos/ioosngdac/w
 
 Assuming these 3 requirements are met, you can use the [IOOS Glider DAC Accession Records Catalog](https://gliders.ioos.us/status/datasets/ncei/?page=1) to search for the accession records for a given __datasetID__, partial __datasetID__, data provider, or glider call sign.
 
+#### Q: How do I obtain a WMO ID for my glider so that my data set can be released to the [Global Telecommunication System (GTS)](https://public.wmo.int/en/programmes/global-telecommunication-system)?
+
+Recent changes to the WMO ID rules specify that a single WMO ID may be used to identify a glider regardless of the WMO region it was deployed in. So, if you have already acquired a WMO ID for a glider, that WMO ID can be used for future deployments of that glider anywhere in the world.  If you do not have a WMO ID for a specific glider, you can request one by [contacting the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and providing the [required information](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions/_edit#q-how-do-i-become-a-registered-data-provider-to-the-us-ioos-glider-data-assembly-center).
+
 #### Q: How can I have profiles from my data set released to the [Global Telecommunication System (GTS)](https://public.wmo.int/en/programmes/global-telecommunication-system)?
 
 A WMO ID, used to identify the glider/platform, is required for all observations released on the GTS. The WMO id must be specified in the __wmo_id/wmo_platform_code__ global attribute and have the __gts_ingest__ global attribute to to "True".
