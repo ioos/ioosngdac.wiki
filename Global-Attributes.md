@@ -20,7 +20,7 @@ Acknowledgement of funding agencies and sources used to produce the data
 ### _comment_ ###
 
 Additional information about the deployment not captured elsewhere. Typically includes deployment information including, but not limited to the deployment team, shoreside support, deploying boat, marine, etc.
-- **Example**: _"Glider deployed by Jerry Garcia, Bob Weir, Phil Lesh aboard the R/V Furthr out of San Francisco, CA. Shoreside support provided by Dick Latvala"_
+- **Example**: _"Glider deployed by Bill Graham aboard the R/V Furthr out of San Francisco, CA. Shoreline support provided by Dick Latvala"_
 - **Role**: **required**
 - **Conventions/References**:
 
