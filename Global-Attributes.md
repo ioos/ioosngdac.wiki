@@ -106,6 +106,119 @@ ISO-8601 formatted date and time at which the file was modified.
 - **Role**: **recommended if applicable**
 - **Conventions/References**: [ISO-8601 dates/times](https://en.wikipedia.org/wiki/ISO_8601)|
 
+### _geospatial_bounds_
+
+Describes the data's 2D or 3D geospatial extent in OGC's Well-Known Text (WKT) Geometry format. The meaning and order of values for each point's coordinates depends on the coordinate reference system (CRS). The ACDD default is 2D geometry in the EPSG:4326 coordinate reference system. The default may be overridden with _**geospatial_bounds_crs**_ and _**geospatial_bounds_vertical_crs**_. EPSG:4326 coordinate values are latitude (decimal degrees_north) and longitude (decimal degrees_east), in that order. Longitude values in the default case are limited to the [-180, 180) range.
+
+- **Example**: _"POLYGON ((38.0536703048957 -74.20166862308227, 38.0536703048957 -74.20081956220787, 38.05331211493323 -74.20081956220787, 38.05331211493323 -74.20166862308227, 38.0536703048957 -74.20166862308227))"_
+- **Role**: **recommended**
+- **Conventions/References**: [Well-Know Text Representation of Coordinate Reference Systems](https://www.ogc.org/standards/wkt-crs), [ACDD geospatial_bound](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#geospatial_bounds)
+
+### _geospatial_bounds_crs_
+
+Coordinate reference system for the _**geospatial_bound**_.
+
+- **Example**: _"EPSG:4326"_
+- **Role**: **required**
+- **Conventions/References**: [Coordinate Reference Systems](https://en.wikipedia.org/wiki/Spatial_reference_system), [ACDD geospatial_bounds](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#geospatial_bounds_crs)
+
+### _geospatial_bounds_vertical_crs_
+
+Coordinate reference system for the _**geospatial_vertical***_ attributes.
+
+- **Example**: _"EPSG:5831"_
+- **Role**: **required**
+- **Conventions/References**: [Coordinate Reference Systems](https://en.wikipedia.org/wiki/Spatial_reference_system), [ACDD geospatial_bounds_vertical_crs](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#geospatial_bounds_vertical_crs)
+
+### _geospatial_lat_max_
+
+String containing the northernmost latitude of the profile.
+
+- **Example**: _"39.44806115541661"_
+- **Role**: **required**
+
+### _geospatial_lat_min_
+
+String containing the southernmost latitude of the profile.
+
+- **Example**: _"38.053496217125875"_
+- **Role**: **required**
+
+### _geospatial_lat_resolution_
+
+- **Example**: _"0.00001 degree"_
+- **Role**: **required**
+
+### _geospatial_lat_units_
+
+Latitude units.
+
+- **Example**: _"degrees_north"_
+- **Role**: **required**
+
+### _geospatial_lon_max_
+
+String containing the easternmost longitude of the profile.
+
+- **Example**: _"-73.04047803782304"_
+- **Role**: **required**
+
+### _geospatial_lon_min_
+
+String containing the westernmost longitude of the profile.
+
+- **Example**: _"-74.76908104289834"_
+- **Role**: **required**
+
+### _geospatial_lon_resolution_
+
+Approximate longitude resolution.
+
+- **Example**: _"0.00001 degree"_
+- **Role**: **required**
+
+### _geospatial_lon_units_
+
+Longitude units.
+
+- **Example**: _"degrees_east"_
+- **Role**: **required**
+
+### _geospatial_vertical_max_
+
+Maximum depth of the profile.
+
+- **Example**: _"97.8563"_
+- **Role**: **required**
+
+### _geospatial_vertical_min_
+
+Minimum depth of the profile.
+
+- **Example**: _"0.01984897_"
+- **Role**: **required**
+
+### _geospatial_vertical_positive_
+
+Direction of increasing positive depth.
+
+- **Example**: _"down"_
+- **Role**: **required**
+
+### _geospatial_vertical_resolution_
+
+Approximate resolution of the profiled depth measurements.
+
+- **Example**: _"1"_
+- **Role**: **required**
+
+### _geospatial_vertical_units_
+
+Profile depth units
+
+- **Example**: _"m"_
+- **Role**: **required**
+
 ### _gts_ingest_
 
 Specifies whether the data is intended to be harvested by [NDBC](https://www.ndbc.noaa.gov/) for release on the [Global Telecommuncation System](https://public.wmo.int/en/programmes/global-telecommunication-system). Data released to the GTS are available for assimilation into local, regional and global ocean models to increase the accuracy of the forecasts and hindcast validation. In order for NDBC to harvest the dataset, this attribute must have a value of _"True"_. If not included, the Glider DAC will automatically set this attribute to _"True"_, indicating that the data is available for GTS release.
@@ -271,3 +384,45 @@ Provide a useful summary or abstract for the data in the file. This summary is u
 The following addendum is added to this attribute prior to archiving by NCEI:
 
 _“Addendum: The Integrated Ocean Observing System’s National Glider Data Assembly Center receives sets of individual NetCDF files comprising an individual glider deployment from data operators and providers around the world. These files are checked for compliance and then aggregated into a single data set representing the entire deployment and made available via ERRDAP and THREDDS end points, making the data sets available to the public. Currently, the data sets provide measurements of physical oceanographic properties (temperature, salinity, conductivity and density). Future plans, currently under development, include providing access to biological and chemical properties. Once the deployment has been completed, as specified by the glider operator or data provider, the data set is marked for archiving, at which point it is added to the National Centers for Environmental Information (NCEI, formerly NODC) data archive to create a permanent archive of the data set.”_
+
+### _time_coverage_duration_
+
+Duration/length of the profile specified in the ISO 8601:2004 duration format
+
+- **Example**: _"PT02M55S"_ 
+- **Conventions/References**: [ACDD time_coverage_duration](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#time_coverage_duration), [ACDD Attribute Content Guidance](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#Attribute_Content_Guidance), [ISO 8601:2004 duration format](https://en.wikipedia.org/wiki/ISO_8601#Durations)
+
+### _time_coverage_end_
+
+ISO-8601 formatted timestamp specifying the end time of the profile.
+
+- **Example**: _"2023-02-03T18:06:59Z"_
+- **Conventions/References**: [ACDD time_coverage_end](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#time_coverage_end), [ACDD Attribute Content Guidance](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#Attribute_Content_Guidance)
+
+### _time_coverage_resolution_
+
+Describes the targeted or approximate time period between each measurement in the profile specified in the ISO 8601:2004 duration format.
+
+- **Example**: _"PT04S"_
+- **Conventions/References**: [ACDD time_coverage_resolution](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#time_coverage_resolution), [ACDD Attribute Content Guidance](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#Attribute_Content_Guidance), [ISO 8601:2004 duration format](https://en.wikipedia.org/wiki/ISO_8601#Durations)
+
+### _time_coverage_start_
+
+ISO-8601 formatted timestamp specifying the start time of the profile.
+
+- **Example**: _"2023-01-18T17:25:26Z"_
+- **Conventions/References**: [ACDD time_coverage_start](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#time_coverage_start), [ACDD Attribute Content Guidance](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3#Attribute_Content_Guidance)
+
+### _title_
+
+Title of the data set. We recommend using the same value as that used for the [_**id**_](#id) attribute.
+
+### _wmo_platform_code_
+
+**Important Update: for previous versions of the Glider DAC NetCDF specification, this attribute was previously called _wmo_id_.  Please update your processing code to change the attribute name.**
+
+The unique WMO ID code for the glider platform, specified as a string.  This code must be [requested](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions#wmo-ids-and-gts) for the specific platform and this code must only be used to identify the specific platform for which it was requested. Inclusion of a value for this attribute, combined with [_**gts_ingest**_](gts_ingest), enables the harvest and distribution of profiles from this data set to GTS. See the [IOOS Metadata Profile documentation on GTS distribution](https://ioos.github.io/ioos-metadata/ioos-metadata-profile-v1-2.html#for-ndbc-to-pull-data-for-a-dataset-to-the-gts) for more information.
+
+- **Example**: _"4801500"_
+- **Role**: **recommended for GTS distribution**
+- **Conventions/References**: [U.S. IOOS Glider DAC GTS Distribution](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions#q-how-can-i-have-profiles-from-my-data-set-released-to-the-global-telecommunication-system-gts)
