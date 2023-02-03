@@ -19,8 +19,8 @@
 
 |Attribute|Description|Example|Role|References|
 |---------|-----------|-------|----|----------|
-|acknowledgment|Acknowledgement of funding agencies and sources used to produce the data|Funding provided by NOAA|**required**|
-|comment|Additional information about the deployment not captured elsewhere. Typically includes deployment information including, but not limited to the deployment team, shoreside support, deploying boat, marine, etc.|Glider deployed by Jerry Garcia, Bob Weir, Phil Lesh aboard the R/V Furthr out of San Francisco, CA. Shoreside support provided by Dick Latvala|**required**|
+|`acknowledgment`|Acknowledgement of funding agencies and sources used to produce the data|Funding provided by NOAA|**required**|
+|`comment`|Additional information about the deployment not captured elsewhere. Typically includes deployment information including, but not limited to the deployment team, shoreside support, deploying boat, marine, etc.|Glider deployed by Jerry Garcia, Bob Weir, Phil Lesh aboard the R/V Furthr out of San Francisco, CA. Shoreside support provided by Dick Latvala|**required**|
 |Conventions|Comma separated list of conventions followed in creation of the file|ACDD-1.3, CF-1.6|**required**|[ACDD](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3)<br />[CF](https://cfconventions.org/Data/cf-conventions/cf-conventions-1.10/cf-conventions.html)|
 |contributor_name|First and last names of all persons contributing the production of the data set. Multiple contributor names may be specified with comma-separated list syntax|Jerry Garcia,Bob Weir,Phil Lesh,Mickey Hart,Bill Kreutzmann,Keith Godchaux,Ron McKernan,Dick Latvala|**required**||
 |contributor_role|The role of any individuals or institutions that contributed to the creation of this data. Multiple contributors may be specified with comma-separated list syntax.|principalInvestigator,collaborator|**required**|[NERC contributor roles](https://vocab.nerc.ac.uk/collection/G04/current/)|
