@@ -19,7 +19,7 @@ Descriptions of required and recommended global attributes are found below.
 |[contributor_name](#contributor_name)|**required**|[institution](#institution)|**required**|
 |[contributor_role]()|**recommended**|[keywords](#keywords)|**required**|
 |[creator_email](#contributor_role)|**required**|[keywords_vocabulary](#keywords_vocabulary)|**required**|
-|[creator_institution](#creator_institution)|**required**|[license](#license)|**required**|
+|[creator_institution](#creator_institution)|**required**|[license](#license)|**required**||[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
 |[creator_url](#creator_url)|**required**|[mode](#mode)|**required**|
 |[creator_name](#creator_name)|**required**|[naming_authority](#naming_authority)|**required**|
 |[date_created](#date_created)|**required**|[platform_type](#platform_type)|**required**|
@@ -34,7 +34,7 @@ Descriptions of required and recommended global attributes are found below.
 |[references](#references)|**required**|
 |[sea_name](#sea_name)|**required**|
 |[sea_name_vocabulary](#sea_name_vocabulary)|**required**|
-|[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
+
 |[summary](#summary)|**required**|
 
 
