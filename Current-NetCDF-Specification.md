@@ -1,6 +1,6 @@
 # Current U.S. IOOS Glider Data Assembly Center NetCDF Specification
 
-**Updated: 2023-02-03 - kerfoot**
+    2023-02-03: kerfoot - first draft of global attributes specification
 
 ## Contents
 
