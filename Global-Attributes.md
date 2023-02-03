@@ -1,5 +1,12 @@
 # Global Attributes
 
+### acknowledgement 
+
+| Description | Example | Role | References |
+|-|-|-|-|
+|Acknowledgement of funding agencies and sources used to produce the data|Funding provided by NOAA|**required**|
+
+
 |Attribute|Description|Example|Role|References|
 |---------|-----------|-------|----|----------|
 |acknowledgment|Acknowledgement of funding agencies and sources used to produce the data|Funding provided by NOAA|**required**|
