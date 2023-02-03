@@ -10,68 +10,6 @@ Where applicable, we use [NERC Vocabulary Server Controlled Vocabularies](https:
 
 Descriptions of required and recommended global attributes are found below.
 
-## Global Attribute Quick Reference
-
-|Attribute|Role|Attribute|Role|Attribute|Role|
-|---------|----|---------|----|---------|----|
-|[acknowledgment](#acknowledgment)|**required**|[history](#history)|**required**|[publisher_name](#publisher_name)|**required**|
-|[Conventions](#Conventions)|**required**|[id](#id)|**required**|[publisher_url](#publisher_url)|**required**|
-|[contributor_name](#contributor_name)|**required**|[institution](#institution)|**required**|
-|[contributor_role]()|**recommended**|[keywords](#keywords)|**required**|
-|[creator_email](#contributor_role)|**required**|[keywords_vocabulary](#keywords_vocabulary)|**required**|
-|[creator_institution](#creator_institution)|**required**|[license](#license)|**required**||[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
-|[creator_url](#creator_url)|**required**|[mode](#mode)|**required**|
-|[creator_name](#creator_name)|**required**|[naming_authority](#naming_authority)|**required**|
-|[date_created](#date_created)|**required**|[platform_type](#platform_type)|**required**|
-|[date_issued](#date_issued)|**recommended**|[processing_level](#processing_level)|**required**|
-|[date_modified](#date_modified)|**recommended**|[project](#project)|**recommended**|
-|[gts_ingest](#gts_ingest)|**required**|[publisher_email](#publisher_email)|**required**|
-
-
-
-|
-|
-|[references](#references)|**required**|
-|[sea_name](#sea_name)|**required**|
-|[sea_name_vocabulary](#sea_name_vocabulary)|**required**|
-
-|[summary](#summary)|**required**|
-
-
-|Attribute|Role|
-|---------|----|
-|[acknowledgment](#acknowledgment)|**required**|
-|[Conventions](#Conventions)|**required**|
-|[contributor_name](#contributor_name)|**required**|
-|[contributor_role]()|**recommended**|
-|[creator_email](#contributor_role)|**required**|
-|[creator_institution](#creator_institution)|**required**|
-|[creator_url](#creator_url)|**required**|
-|[creator_name](#creator_name)|**required**|
-|[date_created](#date_created)|**required**|
-|[date_issued](#date_issued)|**recommended**|
-|[date_modified](#date_modified)|**recommended**|
-|[gts_ingest](#gts_ingest)|**required**|
-|[history](#history)|**required**|
-|[id](#id)|**required**|
-|[institution](#institution)|**required**|
-|[keywords](#keywords)|**required**|
-|[keywords_vocabulary](#keywords_vocabulary)|**required**|
-|[license](#license)|**required**|
-|[mode](#mode)|**required**|
-|[naming_authority](#naming_authority)|**required**|
-|[platform_type](#platform_type)|**required**|
-|[processing_level](#processing_level)|**required**|
-|[project](#project)|**recommended**|
-|[publisher_email](#publisher_email)|**required**|
-|[publisher_name](#publisher_name)|**required**|
-|[publisher_url](#publisher_url)|**required**|
-|[references](#references)|**required**|
-|[sea_name](#sea_name)|**required**|
-|[sea_name_vocabulary](#sea_name_vocabulary)|**required**|
-|[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
-|[summary](#summary)|**required**|
-
 ### _acknowledgment_ 
 
 Acknowledgement of funding agencies and sources used to produce the data
