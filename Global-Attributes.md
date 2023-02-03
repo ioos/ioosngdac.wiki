@@ -10,7 +10,7 @@ Where applicable, we use [NERC Vocabulary Server Controlled Vocabularies](https:
 
 Descriptions of required and recommended global attributes are found below and a quick reference can be found [here](#global-attribute-quick-reference).
 
-### _acknowledgement_ 
+### _acknowledgment_ 
 
 Acknowledgement of funding agencies and sources used to produce the data
 - **Example**: _"Funding provided by NOAA"_
@@ -162,26 +162,29 @@ The unique name or identifier of the vocabulary from which keywords are taken. I
 
 Description of the restrictions to data access, distribution and citation.
 
+- **Example**: _"This data may be redistributed and used without restriction.  Data provided as is with no expressed or implied assurance of quality assurance or quality control."_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
 
 ## Global Attribute Quick Reference
 
 |Attribute|Role|
 |---------|----|
 |[acknowledgment](#acknowledgment)|**required**|
-|Conventions|**required**|
-|contributor_name|**required**|
-|contributor_role|**recommended**|
-|creator_email|**required**|
-|creator_institution|**required**|
-|creator_url|**required**|
-|creator_name|**required**|
-|date_created|**required**|
-|date_issued|**recommended**|
-|date_modified|**recommended**|
-|gts_ingest|**required|
-|history|**required**|
-|id|**required**|
-|institution|**required**|
-|keywords|**required**|
-|keywords_vocabulary|**required**|
-|license|**required**|
+|[Conventions](#Conventions)|**required**|
+|[contributor_name](#contributor_name)|**required**|
+|[contributor_role]()|**recommended**|
+|[creator_email](#contributor_role)|**required**|
+|[creator_institution](#creator_institution)|**required**|
+|[creator_url](#creator_url)|**required**|
+|[creator_name](#creator_name)|**required**|
+|[date_created](#date_created)|**required**|
+|[date_issued](#date_issued)|**recommended**|
+|[date_modified](#date_modified)|**recommended**|
+|[gts_ingest](#gts_ingest)|**required**|
+|[history](#history)|**required**|
+|[id](#id)|**required**|
+|[institution](#institution)|**required**|
+|[keywords](#keywords)|**required**|
+|[keywords_vocabulary](#keywords_vocabulary)|**required**|
+|[license](#license)|**required**|
