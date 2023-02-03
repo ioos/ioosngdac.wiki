@@ -42,7 +42,7 @@ Descriptions of required and recommended global attributes are found below.
 |[publisher_url](#publisher_url)|**required**|
 |[references](#references)|**required**|
 |[sea_name](#sea_name)|**required**|
-|[sea_name_vocabulary](#sea_name_vocabulary)|**required|
+|[sea_name_vocabulary](#sea_name_vocabulary)|**required**|
 |[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
 |[summary](#summary)|**required**|
 
