@@ -8,7 +8,39 @@ The following is the list of global attributes required and recommended in the N
 
 Where applicable, we use [NERC Vocabulary Server Controlled Vocabularies](https://vocab.nerc.ac.uk/) to standardize attribute values used by cataloging services to harvest data set metadata, which improves data set discovery and archiving.
 
-Descriptions of required and recommended global attributes are found below and a quick reference can be found [here](#global-attribute-quick-reference).
+Descriptions of required and recommended global attributes are found below.
+
+## Global Attribute Quick Reference
+
+|Attribute|Role|
+|---------|----|
+|[acknowledgment](#acknowledgment)|**required**|
+|[Conventions](#Conventions)|**required**|
+|[contributor_name](#contributor_name)|**required**|
+|[contributor_role]()|**recommended**|
+|[creator_email](#contributor_role)|**required**|
+|[creator_institution](#creator_institution)|**required**|
+|[creator_url](#creator_url)|**required**|
+|[creator_name](#creator_name)|**required**|
+|[date_created](#date_created)|**required**|
+|[date_issued](#date_issued)|**recommended**|
+|[date_modified](#date_modified)|**recommended**|
+|[gts_ingest](#gts_ingest)|**required**|
+|[history](#history)|**required**|
+|[id](#id)|**required**|
+|[institution](#institution)|**required**|
+|[keywords](#keywords)|**required**|
+|[keywords_vocabulary](#keywords_vocabulary)|**required**|
+|[license](#license)|**required**|
+|[mode](#mode)|**required**|
+|[naming_authority](#naming_authority)|**required**|
+|[platform_type](#platform_type)|**required**|
+|[processing_level](#processing_level)|**required**|
+|[project](#project)|**recommended**|
+|[publisher_email](#publisher_email)|**required**|
+|[publisher_name](#publisher_name)|**required**|
+|[publisher_url](#publisher_url)|**required**|
+|[references](#references)|**required**|
 
 ### _acknowledgment_ 
 
@@ -166,25 +198,74 @@ Description of the restrictions to data access, distribution and citation.
 - **Role**: **required**
 - **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
 
-## Global Attribute Quick Reference
+### _mode_
 
-|Attribute|Role|
-|---------|----|
-|[acknowledgment](#acknowledgment)|**required**|
-|[Conventions](#Conventions)|**required**|
-|[contributor_name](#contributor_name)|**required**|
-|[contributor_role]()|**recommended**|
-|[creator_email](#contributor_role)|**required**|
-|[creator_institution](#creator_institution)|**required**|
-|[creator_url](#creator_url)|**required**|
-|[creator_name](#creator_name)|**required**|
-|[date_created](#date_created)|**required**|
-|[date_issued](#date_issued)|**recommended**|
-|[date_modified](#date_modified)|**recommended**|
-|[gts_ingest](#gts_ingest)|**required**|
-|[history](#history)|**required**|
-|[id](#id)|**required**|
-|[institution](#institution)|**required**|
-|[keywords](#keywords)|**required**|
-|[keywords_vocabulary](#keywords_vocabulary)|**required**|
-|[license](#license)|**required**|
+Identifies the data set as realtime (_"rt"_) or delayed (_"delayed"_). Real-time data sets are typically decimated, lower resolution as compared to a delayed mode data set which is undecimated and high resolution.  If omitted, the mode is set by the type of the data set specified on the [data set registration page](https://gliders.ioos.us/providers/).
+
+- **Example**: "_rt_"
+- **Role**: **required**
+
+### _naming_authority_
+
+The organization that provides the _**id**_ for the dataset. The combination of the _**naming_authority**_ and the _**id**_ should be a globally unique identifier for the dataset. A reverse-DNS naming is recommended; URIs are also acceptable.
+
+- **Example**: _"edu.rutgers.marine"_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _platform_type_
+
+Glider make and model.
+
+- **Example**: _"Teledyne Webb Research Slocum G1 glider"_
+- **Role:**: **required**
+- **Conventions/References**: The list of available platforms can be found in the [NVS BODC Platform Models B76 Collection](http://vocab.nerc.ac.uk/collection/B76/current/)
+
+### _processing_level_
+
+Description of the processing and quality control level of the data.
+
+- **Example**: _"Level 0 data extracted from raw Slocum glider data files with QARTOD quality control algorithms applied."_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery)
+
+### _project_
+
+The name of the project(s) principally responsible for originating this data.  Multiple projects are separated by commas.
+
+- **Example**: _"LTER,CONVERGE"_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery)
+
+### _publisher_email_
+
+Email address of the publisher of the data. Multiple values are separated by commas. Individuals or group email addresses are allowed.
+
+- **Role**: **required**
+
+### _publisher_name_
+
+Name of the publisher of the data. Multiple values are separated by commas. Individual or group names are allowed.
+
+- **Role**: **required**
+
+### _publisher_url_
+
+A URL for the publisher of the data.
+
+- **Role**: **recommended, if available. Multiple values are separated by commas.
+
+### _references_
+
+Published or web-based references that describe the data or methods used to produce it. Recommend URIs (such as a URLs, DOIs or Accession Records) for papers, references or archived records. Multiple references are be separated by commas.
+
+- **Role**: **recommended if available**
+- **Conventions/References**: [CF Conventions](https://cfconventions.org/), [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _sea_name_
+
+The names of the water body(s) in which the data were collected.
+
+- **Example**: _"North Atlantic Ocean"_
+- **Role**: **required**
+- **Conventions/References**: [NCEI Sea Names Vocabulary](https://www.ncei.noaa.gov/data/oceans/ncei/vocabulary/seanames.xml), [CF Standardized Regions List](https://cfconventions.org/Data/standardized-region-list/standardized-region-list.current.html)
