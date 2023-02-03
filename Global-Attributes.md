@@ -42,6 +42,9 @@ Descriptions of required and recommended global attributes are found below.
 |[publisher_url](#publisher_url)|**required**|
 |[references](#references)|**required**|
 |[sea_name](#sea_name)|**required**|
+|[sea_name_vocabulary](#sea_name_vocabulary)|**required|
+|[standard_name_vocabulary](#standard_name_vocabulary)|**required**|
+|[summary](#summary)|**required**|
 
 ### _acknowledgment_ 
 
@@ -270,3 +273,37 @@ The names of the water body(s) in which the data were collected.
 - **Example**: _"North Atlantic Ocean"_
 - **Role**: **required**
 - **Conventions/References**: [NCEI Sea Names Vocabulary](https://www.ncei.noaa.gov/data/oceans/ncei/vocabulary/seanames.xml), [CF Standardized Regions List](https://cfconventions.org/Data/standardized-region-list/standardized-region-list.current.html)
+
+### _sea_name_vocabulary_
+
+URL of the vocabulary containing the _**sea_name**_
+
+- **Example**: _"https://www.ncei.noaa.gov/data/oceans/ncei/vocabulary/seanames.xml"_
+- **Role**: **required**
+- **Conventions/References**: [NCEI Sea Names Vocabulary](https://www.ncei.noaa.gov/data/oceans/ncei/vocabulary/seanames.xml), [CF Standardized Regions List](https://cfconventions.org/Data/standardized-region-list/standardized-region-list.current.html), [CF Conventions](https://cfconventions.org/), [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery)
+
+### _source_
+
+The input data sources regardless of the method of production method used.
+
+- **Example**: _“Observational data from a profiling glider.”_
+- **Role**: **required**
+- **Conventions/References**:
+
+
+### _standard_name_vocabulary_
+
+Version of CF standard names used for variables. The vocabulary can be named or contain a url. If a variables does not have an existing standard name in the CF-managed list, the variable should not include a standard_name attribute. In these cases, a standard name can be proposed to the CF community for consideration.
+
+- **Example**: _“Standard Name Table Version 79, 19 March 2022”_
+- **Role**: **required**
+- **Conventions/References**: [CF Standard Names Table](https://cfconventions.org/Data/cf-standard-names/current/build/cf-standard-name-table.html),[CF Conventions](https://cfconventions.org/), [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _summary_
+Provide a useful summary or abstract for the data in the file. This summary is used as the primary piece of information describing the data set for discovery and archiving purposes. As such, careful thought should be put into constructing the summary. The summary should contain the goals of the project, the planned track of the glider and the parameters measured and contained in the data set.
+
+- **Example**: _“Slocum glider dataset gathered as part of the TEMPESTS (The Experiment to Measure and Predict East coast STorm Strength), funded by NOAA through CINAR (Cooperative Institute for the North Atlantic Region). The glider will be deployed in the coastal waters of New Jersey and perform onshore to offshore transects from the shelf across the shelf slope. This dataset contains physical oceanographic measurements of temperature, conductivity, salinity, density and estimates of depth-average currents.”_
+
+The following addendum is added to this attribute prior to archiving by NCEI:
+
+_“Addendum: The Integrated Ocean Observing System’s National Glider Data Assembly Center receives sets of individual NetCDF files comprising an individual glider deployment from data operators and providers around the world. These files are checked for compliance and then aggregated into a single data set representing the entire deployment and made available via ERRDAP and THREDDS end points, making the data sets available to the public. Currently, the data sets provide measurements of physical oceanographic properties (temperature, salinity, conductivity and density). Future plans, currently under development, include providing access to biological and chemical properties. Once the deployment has been completed, as specified by the glider operator or data provider, the data set is marked for archiving, at which point it is added to the National Centers for Environmental Information (NCEI, formerly NODC) data archive to create a permanent archive of the data set.”_
