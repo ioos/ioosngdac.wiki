@@ -12,10 +12,10 @@ Descriptions of required and recommended global attributes are found below.
 
 ## Global Attribute Quick Reference
 
-|Attribute|Role|Attribute|Role|
-|---------|----|---------|----|
-|[acknowledgment](#acknowledgment)|**required**|[history](#history)|**required**|
-|[Conventions](#Conventions)|**required**|[id](#id)|**required**|
+|Attribute|Role|Attribute|Role|Attribute|Role|
+|---------|----|---------|----|---------|----|
+|[acknowledgment](#acknowledgment)|**required**|[history](#history)|**required**|[publisher_name](#publisher_name)|**required**|
+|[Conventions](#Conventions)|**required**|[id](#id)|**required**|[publisher_url](#publisher_url)|**required**|
 |[contributor_name](#contributor_name)|**required**|[institution](#institution)|**required**|
 |[contributor_role]()|**recommended**|[keywords](#keywords)|**required**|
 |[creator_email](#contributor_role)|**required**|[keywords_vocabulary](#keywords_vocabulary)|**required**|
@@ -29,17 +29,8 @@ Descriptions of required and recommended global attributes are found below.
 
 
 
-
-
-
-
-
-
-
-
-
-|[publisher_name](#publisher_name)|**required**|
-|[publisher_url](#publisher_url)|**required**|
+|
+|
 |[references](#references)|**required**|
 |[sea_name](#sea_name)|**required**|
 |[sea_name_vocabulary](#sea_name_vocabulary)|**required**|
