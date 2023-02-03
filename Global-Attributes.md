@@ -167,7 +167,7 @@ Description of the restrictions to data access, distribution and citation.
 
 |Attribute|Role|
 |---------|----|
-|acknowledgment|**required**|
+|[acknowledgment](#acknowledgment)|**required**|
 |Conventions|**required**|
 |contributor_name|**required**|
 |contributor_role|**recommended**|
