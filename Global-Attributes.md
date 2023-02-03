@@ -41,6 +41,7 @@ Descriptions of required and recommended global attributes are found below.
 |[publisher_name](#publisher_name)|**required**|
 |[publisher_url](#publisher_url)|**required**|
 |[references](#references)|**required**|
+|[sea_name](#sea_name)|**required**|
 
 ### _acknowledgment_ 
 
