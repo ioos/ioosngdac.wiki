@@ -8,6 +8,8 @@ The following is the list of global attributes required and recommended in the N
 
 Where applicable, we use [NERC Vocabulary Server Controlled Vocabularies](https://vocab.nerc.ac.uk/) to standardize attribute values used by cataloging services to harvest data set metadata, which improves data set discovery and archiving.
 
+Descriptions of required and recommended global attributes are found below and a quick reference can be found [here](#global-attribute-quick-reference).
+
 ### _acknowledgement_ 
 
 Acknowledgement of funding agencies and sources used to produce the data
@@ -104,21 +106,82 @@ ISO-8601 formatted date and time at which the file was modified.
 - **Role**: **recommended if applicable**
 - **Conventions/References**: [ISO-8601 dates/times](https://en.wikipedia.org/wiki/ISO_8601)|
 
+### _gts_ingest_
 
-|Attribute|Description|Example|Role|References|
-|---------|-----------|-------|----|----------|
-|`acknowledgment`|Acknowledgement of funding agencies and sources used to produce the data|Funding provided by NOAA|**required**|
-|`comment`|Additional information about the deployment not captured elsewhere. Typically includes deployment information including, but not limited to the deployment team, shoreside support, deploying boat, marine, etc.|Glider deployed by Jerry Garcia, Bob Weir, Phil Lesh aboard the R/V Furthr out of San Francisco, CA. Shoreside support provided by Dick Latvala|**required**|
-|Conventions|Comma separated list of conventions followed in creation of the file|ACDD-1.3, CF-1.6|**required**|[ACDD](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_1-3)<br />[CF](https://cfconventions.org/Data/cf-conventions/cf-conventions-1.10/cf-conventions.html)|
-|contributor_name|First and last names of all persons contributing the production of the data set. Multiple contributor names may be specified with comma-separated list syntax|Jerry Garcia,Bob Weir,Phil Lesh,Mickey Hart,Bill Kreutzmann,Keith Godchaux,Ron McKernan,Dick Latvala|**required**||
-|contributor_role|The role of any individuals or institutions that contributed to the creation of this data. Multiple contributors may be specified with comma-separated list syntax.|principalInvestigator,collaborator|**required**|[NERC contributor roles](https://vocab.nerc.ac.uk/collection/G04/current/)|
-|contributor_role_vocabulary|URL for the vocabulary used to describe _contributor_role_. Multiple contributors may be specified with comma-separated list syntax|https://vocab.nerc.ac.uk/collection/G04/current/|**recommended**|[NERC contributor roles](https://vocab.nerc.ac.uk/collection/G04/current/)|
-|creator_email|
-|creator_institution|
-|creator_name|
-|date_created|ISO-8601 formatted date and time at which the file was created|1977-05-08T20:00:00UTC|**required**|[ISO-8601 dates/times](https://en.wikipedia.org/wiki/ISO_8601)|
-|date_issued|ISO-8601 formatted date and time at which the file was issued|1977-05-08T20:00:00UTC|**recommended**|[ISO-8601 dates/times](https://en.wikipedia.org/wiki/ISO_8601)|
-|date_modified|ISO-8601 formatted date and time at which the file was modified|1977-05-09T08:00:00UTC|**recommended**|[ISO-8601 dates/times](https://en.wikipedia.org/wiki/ISO_8601)|
-|history|Provides an audit trail for modifications to the original data. This is a string with one or more lines, each of which has an ISO-8601 formatted date/time and the name and command line parameters of the program used to create or change the data and/or other information about the change.|2014-07-21T00:00:00Z: /bin/writeIoosNc.py|**required**||
-|id|A human readable unique identifier for data set. We recommend using the trajectory variable string name, which must have the following format:<br />**glider-YYYYmmddTHHMM**<br />where glider is the name of the glider and YYYYmmddTHHMM is the deployment date/time.|ru30-20140101T0000|**required**||
-|institution|Institution(s) responsible for collecting the data. Multiple institutions may be specified with comma-separated syntax|Rutgers University,University of Delaware|**required**||
+Specifies whether the data is intended to be harvested by [NDBC](https://www.ndbc.noaa.gov/) for release on the [Global Telecommuncation System](https://public.wmo.int/en/programmes/global-telecommunication-system). Data released to the GTS are available for assimilation into local, regional and global ocean models to increase the accuracy of the forecasts and hindcast validation. In order for NDBC to harvest the dataset, this attribute must have a value of _"True"_. If not included, the Glider DAC will automatically set this attribute to _"True"_, indicating that the data is available for GTS release.
+
+- **Example**: _"True"_ or _"False"_
+- **Role**: **required**
+- **Conventions/References**: [Global Telecommuncation System](https://public.wmo.int/en/programmes/global-telecommunication-system), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _history_
+
+A string containing the processing and modification history for the data set. Each entry should begin with the [ISO 8601:2004](http://en.wikipedia.org/wiki/ISO_8601) Extended Date/Time Format (EDTF) and the name and command line parameters of the program used to create or change the data and/or other information about the change.
+
+- **Example**: _“1977-05-08T20:00:00Z: Raw data processed to NetCDF with /bin/writeIoosNc.py<br />1977-05-10T00:00:00Z: conductivity corrected for thermal lag with /bin/correct_thermal_lag.py”_
+- **Role**: **required**
+- **Conventions/References**: [CF Conventions](https://cfconventions.org/)
+
+### _id_
+
+A unique identifier for data set. We recommend using the trajectory variable string name, which must have the following format:
+
+      glider-YYYYmmddTHHMM-mode
+
+Where glider is the name of the glider and YYYYmmddTHHMM is the deployment date/time and the mode is either _"rt"_ or _"delayed"_. The combination of the [_naming_authority_](#naming_authority) and the id should be globally unique, but the id can be globally unique by itself also. IDs can be URLs, URNs, DOIs, meaningful text strings, a local key, or any other unique string of characters. The id should not include blanks.
+
+- **Example**: _“ru30-20140101T0000-rt”_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _institution_
+
+Institution(s) responsible for the collection and processing of the data. Multiple institutions are separated by commas. Current approved institution names can be found in the [NCEI/GDAC Approved Institutions Authority Table](https://gliders.ioos.us/ncei_authority_tables/institutions.txt). You may request adding a new/missing institution by [Contacting the Glider DAC administration team](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions#q-howto-whom-should-i-ask-questions-that-are-not-answered-here).
+
+- **Example**: _“Rutgers University”_
+- **Role**: **required**
+- **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
+
+### _keywords_
+
+A comma separated list of keywords in a keyword vocabulary collection. We do not require a specific [_keyword_vocabulary_](#keyword_vocabulary), but do suggest using one of the vocabularies contained in the **Conventions/References**.  If no keywords are specified, the DAC will attempt to add pertinent keywords, but we cannot guarantee the accuracy or inclusion of all relevant keywords.
+
+- **Example**: _“AUVS > Autonomous Underwater Vehicles, Oceans > Ocean Pressure > Water Pressure, Oceans > Ocean Temperature > Water Temperature, Oceans > Salinity/Density > Conductivity, Oceans > Salinity/Density > Density, Oceans > Salinity/Density > Salinity”_
+- **Role**: **required**
+- **Conventions/References**: [GCMD Keywords](https://www.earthdata.nasa.gov/learn/find-data/idn/gcmd-keywords), [NERC Vocabulary Service](http://vocab.nerc.ac.uk/collection/)
+
+### _keywords_vocabulary_
+
+The unique name or identifier of the vocabulary from which keywords are taken. If more than one keyword vocabulary is used, each may be presented with a prefix and a following comma, so that keywords may optionally be prefixed with the controlled vocabulary key. If no keywords are specified, the DAC will attempt to add pertinent keywords, but we cannot guarantee the accuracy or inclusion of all relevant keywords.
+
+- **Example**: _"GCMD:GCMD Keywords, CF:NetCDF COARDS Climate and Forecast Standard Names"_
+- **Role**: **required**
+- **Conventions/References**: [GCMD Keywords](https://www.earthdata.nasa.gov/learn/find-data/idn/gcmd-keywords), [NERC Vocabulary Service](http://vocab.nerc.ac.uk/collection/), [CF standard names](https://cfconventions.org/Data/cf-standard-names/current/build/cf-standard-name-table.html)
+
+### _license_
+
+Description of the restrictions to data access, distribution and citation.
+
+
+## Global Attribute Quick Reference
+
+|Attribute|Role|
+|---------|----|
+|acknowledgment|**required**|
+|Conventions|**required**|
+|contributor_name|**required**|
+|contributor_role|**recommended**|
+|creator_email|**required**|
+|creator_institution|**required**|
+|creator_url|**required**|
+|creator_name|**required**|
+|date_created|**required**|
+|date_issued|**recommended**|
+|date_modified|**recommended**|
+|gts_ingest|**required|
+|history|**required**|
+|id|**required**|
+|institution|**required**|
+|keywords|**required**|
+|keywords_vocabulary|**required**|
+|license|**required**|
