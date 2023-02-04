@@ -6,6 +6,6 @@ Documentation and discussion of the U.S. IOOS Glider Data Assembly Center NetCDF
 
 - [Background](#background)
 - [Global Attributes](https://github.com/ioos/ioosngdac/wiki/Global-Attributes)
-- [Variables]()
+- [Variables](https://github.com/ioos/ioosngdac/wiki/Variables)
 
 ## Introduction
