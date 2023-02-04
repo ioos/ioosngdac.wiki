@@ -7,9 +7,16 @@ The following is the list of global attributes required and recommended in the N
 - [ACDD](https://wiki.esipfed.org/Category:Attribute_Conventions_Dataset_Discovery)
 - [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
 
-Where applicable, we use [NERC Vocabulary Server Controlled Vocabularies](https://vocab.nerc.ac.uk/) to standardize attribute values used by cataloging services to harvest data set metadata, which improves data set discovery and archiving.
+Where applicable, the specfication relies on the of use controlled vocabularies to standardize attribute values. This standardization allows cataloging services to harvest data set metadata, which improves data set discovery and archiving:
+
+- [NERC Vocabulary Server Controlled Vocabularies](https://vocab.nerc.ac.uk/)
+- [CF Standard Names](https://cfconventions.org/Data/cf-standard-names/current/build/cf-standard-name-table.html)
+- [CF Standardized Regions](https://cfconventions.org/Data/standardized-region-list/standardized-region-list.current.html)
+- [GCMD Keywords](https://www.earthdata.nasa.gov/learn/find-data/idn/gcmd-keywords)
 
 Descriptions of required and recommended global attributes are found below.
+
+## Global Attributes
 
 ### _acknowledgment_ 
 
