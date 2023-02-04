@@ -1,4 +1,41 @@
+Scratch space for the creation of a quick reference to global attributes.
+
 ## Global Attribute Quick Reference
+
+|Attribute|Attribute|
+|---------|---------|
+|[acknowledgment](#acknowledgment)          |[publisher_name](#publisher_name)|
+|[Conventions](#Conventions)                |[publisher_url](#publisher_url)|
+|[contributor_name](#contributor_name)      |[references](#references)|
+|[contributor_role]()                       |[sea_name](#sea_name)|
+|[creator_email](#contributor_role)         |[sea_name_vocabulary](#sea_name_vocabulary)|
+|[creator_institution](#creator_institution)|[license](#license)|
+|[creator_name](#creator_name)              |[naming_authority](#naming_authority)|
+|[creator_url](#creator_url)                |[mode](#mode)|
+|[date_created](#date_created)              |[platform_type](#platform_type)|
+|[date_issued](#date_issued)                |[processing_level](#processing_level)|
+|[date_modified](#date_modified)            |[project](#project)|
+|[geospatial_bounds]()                      |
+|[geospatial_bounds_crs]()                  |
+|[geospatial_lat_max](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lat_max)
+[geospatial_lat_min](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lat_min)
+[geospatial_lat_resolution](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lat_resolution)
+[geospatial_lat_units](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lat_units)
+[geospatial_lon_max](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lon_max)
+[geospatial_lon_min](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lon_min)
+[geospatial_lon_resolution](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lon_resolution)
+[geospatial_lon_units](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_lon_units)
+[geospatial_vertical_max](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_vertical_max)
+[geospatial_vertical_min](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_vertical_min)
+[geospatial_vertical_positive](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_vertical_positive)
+[geospatial_vertical_resolution](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_vertical_resolution)
+[geospatial_vertical_units](https://github.com/ioos/ioosngdac/wiki/Global-Attributes#geospatial_vertical_units)
+|[gts_ingest](#gts_ingest)                  |[publisher_email](#publisher_email)|
+|[history](#history)                        |[standard_name_vocabulary](#standard_name_vocabulary)|
+|[id](#id)|[summary](#summary)|
+|[institution](#institution)|
+|[keywords](#keywords)|
+|[keywords_vocabulary](#keywords_vocabulary)|
 
 |Attribute|Role|Attribute|Role|
 |---------|----|---------|----|
