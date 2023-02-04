@@ -4,6 +4,7 @@ Documentation on the design and implementation of the U.S. IOOS National Glider 
 
 # Contents
 
+- [NetCDF Specification & Documentation](https://github.com/ioos/ioosngdac/wiki/Current-NetCDF-Specification)
 - [Data Set Registration](https://github.com/ioos/ioosngdac/wiki/Data-Set-Registration)
 - [Archiving](https://github.com/ioos/ioosngdac/wiki/Data-Set-Archiving)
 - [Compliance](https://github.com/ioos/ioosngdac/wiki/Data-Set-Compliance)
@@ -12,6 +13,7 @@ Documentation on the design and implementation of the U.S. IOOS National Glider 
 - [Data Pathways](https://github.com/ioos/ioosngdac/wiki/End-to-End-Dataflow)
 - [Help and Contact Information](https://github.com/ioos/ioosngdac/wiki/Help-and-Contact-Information)
 - [Frequently Asked Questions](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions)
+- [Change and Update Log](https://github.com/ioos/ioosngdac/wiki/Updates)
 
 
 
