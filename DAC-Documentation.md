@@ -6,7 +6,7 @@ Documentation on the design and implementation of the U.S. IOOS National Glider 
 
 - [NetCDF Specification & Documentation](https://github.com/ioos/ioosngdac/wiki/Current-NetCDF-Specification)
     - [Global Attributes](https://github.com/ioos/ioosngdac/wiki/Global-Attributes)
-    - [Variables]()
+    - [Variables](https://github.com/ioos/ioosngdac/wiki/Variables)
 - [Data Flow Through the DAC](https://github.com/ioos/ioosngdac/wiki/End-to-End-Dataflow)
 - [Data Set Registration](https://github.com/ioos/ioosngdac/wiki/Data-Set-Registration)
 - [Archiving](https://github.com/ioos/ioosngdac/wiki/Data-Set-Archiving)
