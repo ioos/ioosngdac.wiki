@@ -1,4 +1,4 @@
-> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ [NetCDF Format Specification](https://github.com/ioos/ioosngdac/wiki/Current-NetCDF-Specification) ▸ **Global Attributes**
+> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ [NetCDF Format Specification](https://github.com/ioos/ioosngdac/wiki/NetCDF-Specification) ▸ **Global Attributes**
 
 
 The following is the list of global attributes required and recommended in the NetCDF specification. The goal of the NetCDF specification is to align with and adhere to the following conventions where possible:
