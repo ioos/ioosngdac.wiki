@@ -1,8 +1,11 @@
-# Current U.S. IOOS Glider Data Assembly Center NetCDF Specification
+> [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **NetCDF Format Specification**
 
-    2023-02-03: kerfoot - first draft of global attributes specification
+Documentation and discussion of the U.S. IOOS Glider Data Assembly Center NetCDF specification.
 
-## Contents
+# Contents
 
+- [Background](#background)
 - [Global Attributes](https://github.com/ioos/ioosngdac/wiki/Global-Attributes)
 - [Variables]()
+
+## Introduction
