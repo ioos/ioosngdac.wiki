@@ -62,9 +62,11 @@ The datasets.xml file consists of 3 parts:
 
 # Issues and Questions
 
-1. How often is the datasets.xml file rewritten?
-2. Is the entire file rewritten each time or only new \<dataset /> fragments added?
-3. What triggers rewriting of the datasets.xml file?
+1. what user builds the ERDDAP datasets.xml? 
+2. what script builds the ERDDAP datasets.xml?
+3. what is the schedule of the datasets.xml catalog build?
+4. Is the entire file rewritten each time or only new \<dataset /> fragments added?
+5. What triggers rewriting of the datasets.xml file?
 
 # Fixes and Suggestions
 
