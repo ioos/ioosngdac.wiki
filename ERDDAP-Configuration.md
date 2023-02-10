@@ -5,6 +5,7 @@ Documentation on the [DAC ERDDAP server](https://dev-gliders.ioos.us/erddap/inde
 # Contents
 - [Background](#background)
 - [Configuration](#configuration)
+- [Build](#build)
 - [Description](#description)
 - [Modification of the datasets.xml File](#events-requiring-a-rewrite-of-the-datasetsxml-file)
 - [Issues & Questions](#issues-and-questions)
@@ -29,6 +30,9 @@ All modifications to the datasets.xml file should therefore be made to the file:
 
     /data/catalog/priv_erddap/datasets.xml
 
+# Build
+
+The datasets.xml file is built at 15 minutes past every hour.
 # Description
 
 The datasets.xml file consists of 3 parts:
