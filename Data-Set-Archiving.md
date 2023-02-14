@@ -15,7 +15,7 @@ Description of the DAC and NCEI data set archiving process.
 # Background
 
 The [National Center for Environmental Information](https://www.ncei.noaa.gov/) archives real-time and delayed-mode DAC
-glider data sets.  The Glider DAC creates archival packages which are picked up by NCEI according to a [pre-defined archiving schedule](#archival-process-schedule). Archival packages are distributed via the [NCEI GeoPortal](https://www.ncei.noaa.gov/metadata/geoportal).  This web application provides both Graphical User Interface search and an API.
+glider data sets. Archived data sets are assigned a permanent accession record that identifies all versions of each data set. The Glider DAC creates archival packages which are picked up by NCEI according to a [pre-defined archiving schedule](#archival-process-schedule). Archival packages are distributed via the [NCEI GeoPortal](https://www.ncei.noaa.gov/metadata/geoportal).  This web application provides both Graphical User Interface search and an API.
 
 NCEI provides [information on searching both via the GUI and the API](https://www.ncei.noaa.gov/metadata/geoportal/#aboutPanel). However, we have created a simplified set of searchable [web pages containing all Glider DAC accession records](https://gliders.ioos.us/status/datasets/ncei/?page=1).
 
