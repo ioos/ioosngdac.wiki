@@ -5,14 +5,32 @@ Description of the DAC and NCEI data set archiving process and proposed fixes to
 # Contents
 
 - [Background](#background)
-- [Archival Process Description](#ncei-archival-process)
+- [Archival Process Description](#archival-process)
+    - [Glider DAC Archiving Process](#glider-dac-archiving-process)
+    - [NCEI Archiving Process](#ncei-archiving-process)
+- [Archival Process Scheduling](#archival-process-schedule)
 - [Issues](#existing-issues)
 - [Proposed Fixes to Existing Infrastructure](#proposed-fixes)
 
 # Background
 
 The [National Center for Environmental Information](https://www.ncei.noaa.gov/) archives real-time and delayed-mode DAC
-glider data sets.  The archiving proces is described below:
+glider data sets.  The Glider DAC creates archival packages which are picked up by NCEI according to a [pre-defined archiving schedule](#archival-process-schedule). Archival packages are distributed via the [NCEI GeoPortal](https://www.ncei.noaa.gov/metadata/geoportal).  This web application provides both Graphical User Interface search and an API.
+
+NCEI provides [information on searching both via the GUI and the API](https://www.ncei.noaa.gov/metadata/geoportal/#aboutPanel). However, we have created a simplified set of searchable [web pages containing all Glider DAC accession records](https://gliders.ioos.us/status/datasets/ncei/?page=1).
+
+# Archival Process 
+
+Data sets archived by NCEI are assigned an accession record which is a permanent identifier for the archival package and all subsequent revisions to the data set. The accession record is used to identify all versions of both the real-time and delayed-mode data set. For the hypothetical data set with id __peggyo-19731210T2000__, all of the following versions of the data set belong to the same accession record:
+
+1. Uncorrected, low resolution data set submitted in real-time
+2. QC'd, low resolution data set submitted just after recovery
+3. QC'd, high resolution data set submitted after recovery
+4. QC'd with new algorithms, high resolution data set submitted after #3
+
+The accession record will point to the same archival package, which will contain 4 versions of the data set, all available under the _**Lineage**_ tab on the [NCEI GeoPortal Web Application](https://www.ncei.noaa.gov/metadata/geoportal).
+
+# Glider DAC Archiving Process
 
 - The data set must meet the following criteria
 
@@ -72,6 +90,8 @@ ssh access to the DAC data server is provided to NCEI. The NCEI archiving proces
     - Additional profiles added to the aggregation
 
     If the md5's match up, there is no new data in the archival package.  If the md5's don't match up, it is assumed that the contents of the package have changed.  The new archival package is transferred to NCEI and the accession is updated with version 2 (or 3, 4, etc.) of the data set. This provides a versioning of the same data set that preserves the processing history of the data set.
+
+# Archival Process Schedule
 
 # Existing Issues
  
