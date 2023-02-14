@@ -21,7 +21,7 @@ NCEI provides [information on searching both via the GUI and the API](https://ww
 
 # Archival Process 
 
-Data sets archived by NCEI are assigned an accession record which is a permanent identifier for the archival package and all subsequent revisions to the data set. The accession record is used to identify all versions of both the real-time and delayed-mode data set. For the hypothetical data set with id __peggyo-19731210T2000__, all of the following versions of the data set belong to the same accession record:
+Data sets archived by NCEI are assigned an accession record which is a permanent identifier for the archival package and all subsequent revisions to the data set. The accession record to a single archive location containing all versions of both the real-time and delayed-mode data set. For the hypothetical data set with id __peggyo-19731210T2000__, all of the following versions of the data set belong to the same accession record:
 
 1. Uncorrected, low resolution data set submitted in real-time
 2. QC'd, low resolution data set submitted just after recovery
