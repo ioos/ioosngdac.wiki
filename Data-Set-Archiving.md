@@ -1,6 +1,6 @@
 > [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **Data Set Archiving**
 
-Description of the DAC and NCEI data set archiving process and proposed fixes to existing infrastructure.
+Description of the DAC and NCEI data set archiving process.
 
 # Contents
 
