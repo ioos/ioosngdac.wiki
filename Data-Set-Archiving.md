@@ -32,15 +32,13 @@ The accession record will point to the same archival package, which will contain
 
 # Glider DAC Archiving Process
 
-- The data set must meet the following criteria
+Each data set located at the DAC is archived if the following criteria are met:
 
-    - Marked as 'Complete' on the data set registration page
-    - Marked as 'Submit to NCEI on Completion' on the data set registration page.
-    - Pass compliance check
+- Marked as 'Complete' on the data set registration page
+- Marked as 'Submit to NCEI on Completion' on the data set registration page
+- All NetCDF files submitted by the user pass the [IOOS Glider DAC compliance check](https://compliance.ioos.us/about)
 
-- Archival packages are __NOT__ created if the data set does not pass the compliance check.
-
-- All individual profile-based NetCDF files submitted by the data provider are aggregated into a 
+Assuming these criteria are met, all individual profile-based NetCDF files submitted by the data provider are aggregated into a 
 [TrajectoryProfile](https://www.ncei.noaa.gov/data/oceans/ncei/formats/netcdf/v2.0/index.html) discrete sampling
 geometry NetCDF-3 file. An [md5 sum](https://en.wikipedia.org/wiki/Md5sum) is calculated and stored as an [extended file
 attribute](https://en.wikipedia.org/wiki/Extended_file_attributes), _user.md5sum_,  on the NetCDF file.  The file naming
@@ -48,27 +46,27 @@ convention for this file is:
     
         DATASET_ID.ncCF.nc3.nc
 
-    and are stored in the following location:
+and are stored in the following location:
 
         /data/data/pub_erddap/USERNAME/DATASET_ID
 
-    and symlinked to:
+which is symlinked to:
 
         /data/data/archive
 
-- The md5 is also written to a file with the following naming convention:
+An md5 checksum is calculated for each aggregated NetCDF data set and is written to a file with the following naming convention:
 
         DATASET_ID.ncCF.nc3.nc.md5
 
-    The .md5 files are written (no symlink) to:
+The .md5 files are written (no symlink) to:
 
         /data/data/archive
 
-- NCEI picks up the archival packages from:
+NCEI picks up the archival packages from:
 
         /home/ncei/archive
 
-    which is a symlink to:
+which is a symlink to:
 
         /data/data/archive
 
@@ -95,12 +93,7 @@ ssh access to the DAC data server is provided to NCEI. The NCEI archiving proces
 
 # Existing Issues
  
-1. __No archival packages have been created since July 20, 2022.__ However, new md5 hashes continue to be created for existing packages.  Does this mean that NCEI will view this as a new archival package and update the existing accessions with the same data set but version 2, 3, 4, etc.?
-2. Archival packages continue to be created by the DAC regardless of whether the data set metadata has changed or not.
-It appears that the data sets is re-aggregated and a new md5 sum is created every 2 hours at 20 minutes past the hour.
-Does this mean that NCEI will archive each of these new data sets since they appear to be different from the previous
-data set md5?
-3. If a data set fails the compliance check, there is no automated process for creating an archival package after the
+1. If a data set fails the compliance check, there is no automated process for creating an archival package after the
 data set has been corrected using extra_atts.json.
 
 # Proposed Fixes
