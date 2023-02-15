@@ -70,7 +70,7 @@ which is a symlink to:
 
         /data/data/archive
 
-# NCEI Archival Process
+# NCEI Archiving Process
     
 ssh access to the DAC data server is provided to NCEI. The NCEI archiving process is as follows:
 
@@ -90,6 +90,11 @@ ssh access to the DAC data server is provided to NCEI. The NCEI archiving proces
     If the md5's match up, there is no new data in the archival package.  If the md5's don't match up, it is assumed that the contents of the package have changed.  The new archival package is transferred to NCEI and the accession is updated with version 2 (or 3, 4, etc.) of the data set. This provides a versioning of the same data set that preserves the processing history of the data set.
 
 # Archival Process Schedule
+
+The following is the schedule of NCEI archiving processes as of **2023-02-15:**
+
+1. **Monday - Sunday @ 19:10 UTC**: Comparison of NCEI archive contents with archival packages available at the DAC in order to determine which, if any, new archival packages are ready for archive.
+2. **Sunday - Thursday @08:50 UTC**: New archive packages (determined in Step #1) are downloaded, archived and assigned accession records. The new archival packages are then distributed via [NCEI GeoPortal](https://www.ncei.noaa.gov/metadata/geoportal/#searchPanel).
 
 # Existing Issues
  
