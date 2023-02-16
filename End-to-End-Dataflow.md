@@ -25,6 +25,8 @@ Please [consult the FAQ](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked
 
 # WMO ID Acquisition
 
+All data sets released on the [Global Telecommunication System](https://public.wmo.int/en/programmes/global-telecommunication-system) must have a valid WMO id. The WMO id is used to identify the platform making the observations. Recent changes to the rules for WMO ids now allow for a single WMO id, regardless of the region for which it was assigned, to be used globally for the same platform. Check the [FAQ section](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions) for information on [requesting a new WMO id](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions#q-how-do-i-obtain-a-wmo-id-for-my-glider-so-that-my-data-set-can-be-released-to-the-global-telecommunication-system-gts).
+
 # Deployment Registration
 
 # Data Provider NetCDF Uploads
