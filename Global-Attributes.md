@@ -263,6 +263,14 @@ Institution(s) responsible for the collection and processing of the data. Multip
 - **Role**: **required**
 - **Conventions/References**: [ACDD Conventions](https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery), [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/)
 
+### _ioos_regional_association_
+
+Acronym or full name of the IOOS regional association under which the deployment was funded, if applicable. This attribute may be omitted if the deployments is not IOOS funded.
+
+- **Example**: _"MARACOOS"_ or _"Mid-Atlantic Regional Association of Coastal Ocean Observing Systems"_
+- **Role**: **optional**
+- **Conventions/References**: [IOOS Regional Associations](https://ioos.noaa.gov/about/regional-associations/)
+
 ### _keywords_
 
 A comma separated list of keywords in a keyword vocabulary collection. We do not require a specific [_keyword_vocabulary_](#keyword_vocabulary), but do suggest using one of the vocabularies contained in the **Conventions/References**.  If no keywords are specified, the DAC will attempt to add pertinent keywords, but we cannot guarantee the accuracy or inclusion of all relevant keywords.
