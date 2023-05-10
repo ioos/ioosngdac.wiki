@@ -11,8 +11,10 @@ Description of the quality control philosophies, methodologies and algorithms ap
     2. [Variable Names](#variable-names)
     3. [Attributes](#attributes)
 - [QARTOD Tests](#qartod-tests)
-    1. [Syntax Test](#syntax-test)
-    2. [Geophysical Parameters](#Geophysical-parameters)
+    1. [Timing/Gap Test](#timinggap-test)
+    2. [Syntax Test](#syntax-test)
+    3. [Location Test](#location-test)
+    4. [Geophysical Parameters](#Geophysical-parameters)
         - [Temperature](#temperature)
 
 ## Overview and Background
@@ -107,10 +109,47 @@ Additionally, all QC variables relating to the quality of the geophysical variab
 
 ## QARTOD Tests
 
+### Timing/Gap Test
+
+__STATUS: Implemented__
+
+Due to the intermittent nature of glider surfacings, the DAC does not test incoming files data sets for gaps in timing. Rather, submitted files are monitored by the DAC administration team. In the event that one or more data files are deemed to not fall within the deployment window, the data provider is notified. The offending files are then manually delete the file(s) from the ftp server and removed from the aggregated data set.
+
 ### Syntax Test
 
+__STATUS: Implicitly Implemented__
+
+The DAC does not explicitly test for the syntax of files submitted by data providers for a few reasons:
+
+The DAC NetCDF specification provides guidelines for file structure but, by design, there is little or no enforcement of syntax.  The specification provides a flexible format that allows for the inclusion (or omission) of additional variables related to geophysical parameters and/or engineering information.  Aside from a the requirement of a small set of time, position and T/S parameters, the contents of submitted files are left up to the data provider. 
+
+The [ERDDAP data server]() requires specific and detailed information on the structure of files submitted for aggregation and serving. In the event that one or more files submitted by the data provider do not conform to the [NetCDF specification](https://github.com/ioos/ioosngdac/blob/master/nc/template/IOOS_Glider_NetCDF_v3.0-qartod.cdl), the server reports one or more warnings/errors and removes the offending file from the aggregation.
+
+The net result is an implicit syntax test which prevents non-conforming NetCDF files from being included in the aggregated data set.
+
 ### Location Test
+
+__STATUS: Under Development__
+
+While it is assumed that accurate GPS positioning identifying the location of the observations is provided by the data providers, there are instances where obviously incorrect GPS positions are assigned to the observations. We are currently working to implement a coarse check of measured (not interpolated) GPS fixes fall within expected bounds (i.e.: not on land).
+
+Currently, this test is implicitly applied using the same methods as outlined in the [Timing/Gap Test](#timinggap-test). When identified, offending files are removed from the aggregation either by the data provider or the DAC administration team.
 
 ### Geophysical Parameters
 
 #### Temperature
+
+__STATUS: Implemented__
+
+Tests:
+|Name|Implemented|Variable|Description|
+|-----|---|------------------|---------------------|
+|flat_line    |__Yes__|qartod_temperature_flat_line_flag              |Invariant value|
+|gross_range    |__Yes__|qartod_temperature_gross_range_flag     |Data point exceeds sensor or operator-selected min/max|
+|rate_of_change    |__Yes__|qartod_temperature_rate_of_change_flag           |Excessive rise/fall test|
+|spike    |__Yes__|qartod_temperature_spike_flag              |Data point n-1 exceeds a selected threshold relative to adjacent data points|
+|climatology|In Progress|qartod_temperature_climatology_flag|Test that data point falls within seasonal expectations. ___Need to define seasonal bounds___.|
+|aggregated    |__Yes__|qartod_temperature_primary_flag           |Aggregation of all above tests to signal overall quality of the observation|
+
+
+
