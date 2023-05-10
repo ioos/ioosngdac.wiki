@@ -1,0 +1,18 @@
+# Contents
+
+- [Determining Data Set QC Status](#determining-data-set-qc-status)
+
+## Determining Data Set QC Status
+
+    Added 2023-05-10 @benjwadams
+
+Files are periodically inspected to see if they require QC.  This is determined by looking at the geophysical variables and referencing the variables (if any) in the ancillary_variables attributes.  These variables are then checked to see if there is an Linux extended attribute (referred to as an xattr hereafter) set for `user.qc_run`.  If this xattr exists, the file is considered to be already checked for QC and is omitted.  If the xattr does not exist, a standard name to see if there are any standard names ending with “status_flag” OR “quality_flag”.  If there are no variables matching these criteria, automatic QC is scheduled.  The xattr method is much quicker at checking whether a file has been QCed instead of opening and inspecting the netCDF files individually.  The current process could be improved even more by determining if existing completed deployments have already been QCed (e.g. at the folder level)
+ 
+ 
+If automatic QC is run, QARTOD is run on flat line, gross range, spike test, and rate of change test.  Of these, only the gross range test has configuration per geophysical variable, contained in the data/qc_config.yml file.  The flat line test is also defined in the qc_config.yml file listed below, but is set to a constant value across the various geophysical variables.  The rate of change and spike test are derived per profile based upon computed stastical measure such as mean and standard deviation.  Note that these values are computed per profile rather than across the entire deployment. Xattr for qc_run is then set
+ 
+If automatic QC is not run due to already existing QC flags, the xattr for user_qc is set since the QC has already been run.
+ 
+The script to generate the ERDDAP catalog adds in the QC variables.  If there are no or few QC variables present, none are added, or a reduced subset are added, respectively.  Unlike the QARTOD application scripts, the ERDDAP QC variables are determined by the name of the variable.  In particular, if a variable starts with “qartod”, or ends with “_qc”, it is considered to be a QC variable.   It may be desirable to unify the behavior of the QC variable detection between the QARTOD code and the script to generate datasets.xml.
+ 
+There is also a variable ending in `_qc` that does not adhere to QARTOD flag conventions and is not generated as part of the QARTOD QC process.  This should likely be retired in favor of the `qartod_<geophysical_variable>_primary_flag` which corresponds to the aggregate flag or standard name of `aggregate_quality_flag` in CF.
