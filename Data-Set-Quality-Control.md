@@ -4,6 +4,7 @@ Description of the quality control philosophies, methodologies and algorithms ap
 
 # Contents
 - [Overview and Background](#overview-and-background)
+- [File and Variable Based GTS Release](#file-and-variable-based-gts-release)
 - [Community Standards and Conventions](#community-standards-and-conventions)
 - [Determining QC Status of Data Provider Submitted Files](#determining-qc-status-of-submitted-data-sets)
 - [QC Flag Variable Conventions](#qc-flag-variable-conventions)
@@ -29,6 +30,25 @@ Observations from Gliders](https://gliders.ioos.us/files/Manual-for-QC-of-Glider
 - Suggested
 
 The DAC is focused on the implementation of the __Required__ and __Strongly Recommended__ suite of tests.
+
+## File and Variable Based GTS Release
+
+In addition to the QC described below, the [U.S. IOOS Glider DAC NetCDF specification](https://github.com/ioos/ioosngdac/blob/master/nc/template/IOOS_Glider_NetCDF_v3.0-qartod.cdl) adopted the IOOS Metadata Profile recommendation of using a [global and variable-based __gts_ingest__ attribute](https://ioos.github.io/ioos-metadata/ioos-metadata-profile-v1-2.html#ndbcgts-ingest) to grant permission to release observations contained in the file to the [Global Telecommunication System](https://public.wmo.int/en/programmes/global-telecommunication-system). The global attribute (__required__) must be included and set to either "True" or "False" and specifies whether any observations contained in the data sets may be released to GTS:
+
+    NC_GLOBAL:gts_ingest = "True" ;
+
+or
+
+    NC_GLOBAL:gts_ingest = "False" ;
+
+__If this global attribute is omitted by the data provider, the DAC will automatically add the attribute and set the value to "True", which signifies that the data set has been approved for GTS release.__
+
+Assuming the global attribute is set to "True", this attribute may also be included on any (or none) geophysical variables to denote release status for that specific observation type.  Inclusion and use of the variable based attribute is left up to the data provider. For example, if the glider operator knows that the CTD has a faulty conductivity cell, making the conductivity measurements questionable or invalid, the user may specify:
+
+    salinity:gts_ingest = "False" ;
+
+This would signify to the NDBC that no salinity profiles, regardless of the results of any salinity QC tests, should be released to GTS. In this case, the temperature observations would still be released, but without the corresponding salinity profile observations.
+
 
 ## Community Standards and Conventions
 
