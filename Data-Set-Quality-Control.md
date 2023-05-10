@@ -45,6 +45,8 @@ The [NetCDF specification](https://github.com/ioos/ioosngdac/blob/master/nc/temp
 
 As the DAC has evolved, it has become apparent that a standardized set of QC flag variables, separate from any user-supplied QC variables, must be present in the data sets to provide criteria used to determine if the observations should be released to the [Global Telecommunication System](https://public.wmo.int/en/programmes/global-telecommunication-system). For this reason, our approach is to define a series of variables that will store the results of the DAC provided QC tests as well as __aggregated__ flags which sum up the overall quality of the observations.
 
+Although the QC flag definitions are defined in the [NetCDF specification](https://github.com/ioos/ioosngdac/blob/master/nc/template/IOOS_Glider_NetCDF_v3.0-qartod.cdl), it is assumed that data providers will omit these definitions from files submitted to the DAC as they will be added by the DAC QC process. In the event that a data provider is providing QC tests based on local knowledge of the operating area, the results of these tests should be stored in variables with an alternate naming convention of their choice that does not collide with the names in the specification. While flexibility is allowed in variable names, it is expected that data providers will include the attributes and other  metadata conventions describe below.
+
 ## QC Flag Variable Conventions
 
 Variable naming conventions and associated metadata (attributes) conform to [CF](https://cfconventions.org/Data/cf-conventions/cf-conventions-1.10/cf-conventions.html#ancillary-data) and [IOOS Metadata Profile](https://ioos.github.io/ioos-metadata/ioos-metadata-profile-v1-2.html#quality-controlqartod) conventions.
@@ -148,7 +150,7 @@ Tests:
 |gross_range    |__Yes__|qartod_temperature_gross_range_flag     |Data point exceeds sensor or operator-selected min/max|
 |rate_of_change    |__Yes__|qartod_temperature_rate_of_change_flag           |Excessive rise/fall test|
 |spike    |__Yes__|qartod_temperature_spike_flag              |Data point n-1 exceeds a selected threshold relative to adjacent data points|
-|climatology|In Progress|qartod_temperature_climatology_flag|Test that data point falls within seasonal expectations. ___Need to define seasonal bounds___.|
+|climatology|Planned|qartod_temperature_climatology_flag|Test that data point falls within seasonal expectations. ___Need to define seasonal bounds___.|
 |aggregated    |__Yes__|qartod_temperature_primary_flag           |Aggregation of all above tests to signal overall quality of the observation|
 
 
