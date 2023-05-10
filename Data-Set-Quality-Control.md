@@ -41,6 +41,8 @@ __This is a working document that will likely change as these standards and the 
 
 ## Determining QC Status of Submitted Data Sets
 
+[[Internal]](https://github.com/ioos/ioosngdac/wiki/Internal-DAC-Administration-Space#determining-data-set-qc-status)
+
 The [NetCDF specification](https://github.com/ioos/ioosngdac/blob/master/nc/template/IOOS_Glider_NetCDF_v3.0-qartod.cdl) for data sets submitted to the IOOS Glider Data Assembly Center was developed with the understanding that glider operators and data managers have a unique knowledge of the local waters in which the gliders are deployed. As such, the specification does not explicitly specify definitions of variables used to store the result of user provided QC tests.
 
 As the DAC has evolved, it has become apparent that a standardized set of QC flag variables, separate from any user-supplied QC variables, must be present in the data sets to provide criteria used to determine if the observations should be released to the [Global Telecommunication System](https://public.wmo.int/en/programmes/global-telecommunication-system). For this reason, our approach is to define a series of variables that will store the results of the DAC provided QC tests as well as __aggregated__ flags which sum up the overall quality of the observations.
