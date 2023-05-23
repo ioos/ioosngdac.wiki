@@ -4,6 +4,7 @@ Description of the end to end flow of data through the U.S. IOOS National Glider
 
 # Steps
 
+- [Data Flow Schematic](#data-flow-schematic)
 - [User Registration](#user-registration)
 - [WMO ID Acquisition](#wmo-id-acquisition)
 - [Deployment Registration](#deployment-registration)
@@ -14,6 +15,12 @@ Description of the end to end flow of data through the U.S. IOOS National Glider
 - [Modifying Metadata](#modifying-metadata)
 - [Data Set Completion](#data-set-completion)
 - [Archiving](#archiving)
+
+# Data Flow Schematic
+
+The image below displays the end-to-end flow of data from the data provider to the DAC and resulting end points.
+
+![Data Flow Schematic](https://github.com/ioos/ioosngdac/blob/master/doco/img/DAC_dataflow.png)
 
 # User Registration
 
