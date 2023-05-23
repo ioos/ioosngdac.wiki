@@ -36,6 +36,8 @@ All data sets released on the [Global Telecommunication System](https://public.w
 
 # Deployment Registration
 
+Data providers __*must*__ register a data set prior to submitting NetCDF files for a real-time or delayed-mode data set. Once the deployment has been registered and one or more NetCDF files have been submitted, the data set status can be tracked via the [data set status page](https://gliders.ioos.us/status/datasets/).
+
 # Data Provider NetCDF Uploads
 
 # Data Set Status
