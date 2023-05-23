@@ -20,7 +20,7 @@ Description of the end to end flow of data through the U.S. IOOS National Glider
 
 The image below displays the end-to-end flow of data from the data provider to the DAC and resulting end points.
 
-![Data Flow Schematic](https://github.com/ioos/ioosngdac/blob/master/doco/img/DAC_dataflow.png)
+![Data Flow Schematic](https://github.com/ioos/ioosngdac/blob/master/doco/img/DAC_dataflow-alt.png)
 
 # User Registration
 
