@@ -87,7 +87,7 @@ It will take some time for the delete event to propagate it's way through the sy
 
 #### Q: How do I obtain a WMO ID for my glider so that my data set can be released to the [Global Telecommunication System (GTS)](https://public.wmo.int/en/programmes/global-telecommunication-system)?
 
-Recent changes to the WMO ID rules specify that a single WMO ID may be used to identify a glider regardless of the WMO region it was deployed in. So, if you have already acquired a WMO ID for a glider, that WMO ID can be used for future deployments of that glider anywhere in the world.  If you do not have a WMO ID for a specific glider, you can request one by [contacting the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and providing the [required information](https://github.com/ioos/ioosngdac/wiki/Frequently-Asked-Questions/_edit#q-how-do-i-become-a-registered-data-provider-to-the-us-ioos-glider-data-assembly-center).
+Recent changes to the WMO ID rules specify that a single WMO ID may be used to identify a glider regardless of the WMO region it was deployed in. So, if you have already acquired a WMO ID for a glider, that WMO ID can be used for future deployments of that glider anywhere in the world.  If you do not have a WMO ID for a specific glider, you can request one by [contacting the DAC administration team](https://github.com/ioos/ioosngdac/wiki/#q-howto-whom-should-i-ask-questions-that-are-not-answered-here) and providing the [required information](https://github.com/ioos/ioosngdac/wiki/Data-Set-Registration#acquire-wmo-id).
 
 [Top &#94;](#frequently-asked-questions)
 
