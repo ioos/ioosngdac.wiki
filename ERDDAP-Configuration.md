@@ -38,7 +38,7 @@ The datasets.xml file is built at 15 minutes past every hour.
 The datasets.xml file consists of 3 parts:
 
 1. Header
-    - Opending <erddapDatasets> opening tag
+    - \<erddapDatasets> opening tag
     - Tags specifying IP blacklists, the maximum number of simultaneous connections allowed from a single IP, etc.
 2. Body
     - Individual data set descriptions enclosed in <dataset /> tags
