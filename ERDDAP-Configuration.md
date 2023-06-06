@@ -41,7 +41,7 @@ The datasets.xml file consists of 3 parts:
     - \<erddapDatasets> opening tag
     - Tags specifying IP blacklists, the maximum number of simultaneous connections allowed from a single IP, etc.
 2. Body
-    - Individual data set descriptions enclosed in <dataset /> tags
+    - Individual data set descriptions enclosed in \<dataset /> tags
         - \<reloadEveryNMinutes />
             - high reload frequency for real-time incomplete data sets
             - low reload frequency for real-time incomplete (active) data sets
