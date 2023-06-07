@@ -59,4 +59,33 @@ The following process is followed in order to create an ERDDAP catalog that accu
 
 ## Catalog Creation
 
+___IMPORTANT___: All data sets will be QC'd by the DAC. Variables created by the [DAC QC process]() can therefore be "hardcoded" into the \<dataset /> template. In the event that a newly registered data set has had one or more files uploaded by the provider and the [DAC QC process]() has not yet run, these variables will show up in the ERDDAP data set but will contain all ___FillValue__.
 
+The following is a description of the proposed steps to create an accurate datasets.xml file. This system can be either triggered by an event (i.e.: upload of one or more new NetCDF files by a provider) or scheduled via the crontab. The creation of individual \<dataset /> element files can also be done asynchronously to further speed up the entire process, but the creation of the datasets.xml file must be done to ensure no race conditions exist that would result in an incomplete \<dataset /> element being written to the file.
+
+1. Determine the names of all active real-time data sets. This should be done by querying the database for all registered data sets with the following conditions:
+    - "delayed_mode" = False or null
+    - "completed" = False
+    - data set name does not end in "_delayed"
+
+All data sets that do not satisfy this criteria should be ignored.
+
+2. Either by event-based notification (inotify) or comparing the most recent mod time of all files submitted by the data provider to the "latest_file_mtime" field of the data set record, determine if the \<dataset /> element should be re-created.
+
+3. Get the list of the __X__ largest files submitted by the data provider, regardless of mtime. Since each NetCDF file represents a single profile, the sizes of the files will not vary much due to the number of observation records stored in each file. The variation in file size will be due almost entirely to the overhead associated with defining variables and their attributes. The largest files will likely contain the largest number of variables.
+
+4. Extract and create the union of all variables from the files identified in #3. This can be done a variety of ways, but I have found that dumping the files as valid CDL and pulling out the variable names, data types and _FillValues in the shell is fastest. I have a shell script that does this. Store this variable set in a CSV or YAML file.
+
+5. Read in the file from #4 and render the XML containing a \<dataVariable /> element for each of the variables.  Include the _FillValue_ as an attribute. This will prevent _FillValues_ from being displayed in the observation records in the event that a submitted NetCDF file is missing one or more parameters. This is based on the idea that we currently ERDDAP will only read metadata for variables from the most recently modified file. I have a template for this to use directly or as an example to build a more custom one for the DAC.
+
+6. The rendered \<dataset /> XML element should be written to a file and stored in a directory somewhere on the system.  All \<dataset /> elements that will be included in the resulting datasets.xml file must be stored in this directory. For the purposes of this exercise, assume the directory is:
+
+        /data/data/datasets-xml
+
+7. After steps 1 - 6 have been performed for all data sets identified in step 1, the following workflow should be used to create the datasets.xml file:
+
+        > cp datasets.xml datasets.xml.previous
+        > cat header.xml >> datasets.xml.tmp
+        > cat /data/data/datasets-xml/*.xml >> datasets.xml.tmp
+        > cat footer.xml >> datasets.xml.tmp
+        > mv datasets.xml.tmp datasets.xml
