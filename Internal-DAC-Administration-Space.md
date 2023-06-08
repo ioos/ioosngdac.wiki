@@ -44,6 +44,8 @@ Full documentation on __build_deployment_qc_queue.sh__ can be viewed using:
 
     > /home/glider/qc/bin/build_deployment_qc_queue.sh -h
 
+These files should be used as inputs to feed the list of files that need to be qc'd.
+
 ## Catalog Description
 
 ERDDAP serves data sets, which are aggregations of individual files, that are described in the datasets.xml catalog file. The datasets.xml file is an XML file that describes the contents and metadata of a glider data set in a format that ERDDAP can understand. In addition to new data sets, XML descriptions of existing data sets may need to be modified to reflect the addition of missing or incorrect metadata associated with the data set.
