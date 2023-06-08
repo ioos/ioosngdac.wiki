@@ -3,9 +3,10 @@
 # Contents
 
 - [Determining Data Set QC Status](#determining-data-set-qc-status)
+  - [Proposed QC Process](#proposed-qc-process)
 - [Catalog Description](#catalog-description)
 - [Building the ERDDAP Catalog](#building-the-erddap-catalog)
-- [Catalog Creation](#catalog-creation)
+  - [Catalog Creation](#catalog-creation)
 
 ## Determining Data Set QC Status
 
@@ -21,6 +22,34 @@ If automatic QC is not run due to already existing QC flags, the xattr for user_
 The script to generate the ERDDAP catalog adds in the QC variables.  If there are no or few QC variables present, none are added, or a reduced subset are added, respectively.  Unlike the QARTOD application scripts, the ERDDAP QC variables are determined by the name of the variable.  In particular, if a variable starts with “qartod”, or ends with “_qc”, it is considered to be a QC variable.   It may be desirable to unify the behavior of the QC variable detection between the QARTOD code and the script to generate datasets.xml.
  
 There is also a variable ending in `_qc` that does not adhere to QARTOD flag conventions and is not generated as part of the QARTOD QC process.  This should likely be retired in favor of the `qartod_<geophysical_variable>_primary_flag` which corresponds to the aggregate flag or standard name of `aggregate_quality_flag` in CF.
+
+### Proposed QC Process
+
+The following is a proposal for the entire QC application process as it applies to active real-time data sets. The application of DAC supplied QC for all other data sets will done in a separate process to be determined.
+
+- Determine the names of all active real-time data sets. This should be done by querying the database for all registered data sets with the following conditions:
+    - "delayed_mode" = False or null
+    - "completed" = False
+    - data set name does not end in "_delayed"
+
+Let's assume that the angus-20230526T0051 data set meet this criteria. For user glider, the following directories should be created:
+
+    /home/glider/qc/datasets
+    /home/glider/qc/queue
+
+1. Write the names of all files that have the __user_qc.run="true" to angus-20230526T0051_qcd.txt:
+
+        > find /data/data/priv_erddap/rutgers/angus-20230526T0051 -maxdepth 1 -mindepth 1 \
+          -type f -exec getfattr -n user.qc_run '{}' 2>/dev/null \; | \
+          grep -v -e 'user.qc_run="true"' -e '^>' -e '^$' | \
+          awk '{print $3}' | sed 's|^|/|g' > ~/qc/datasets/angus-20230526T0051_qcd.txt
+
+2. Write the list of all files to angus-20230526T0051_all_files.txt:
+        > find /data/data/priv_erddap/rutgers/angus-20230526T0051 -type f | \
+          grep -v -e '.txt' -e '.json' -e '.xml' > ~/qc/datasets/angus-20230526T0051_all_files.txt
+
+3. Take the difference to get the list of files that need to be qc'd:
+        > diff angus-20230526T0051_all_files.txt angus-20230526T0051_qcd.txt | grep '^<' | awk '{print $2}' > ~/qc/queue/angus-20230526T0051.txt
 
 ## Catalog Description
 
