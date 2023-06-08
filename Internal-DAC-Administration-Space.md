@@ -32,24 +32,17 @@ The following is a proposal for the entire QC application process as it applies 
     - "completed" = False
     - data set name does not end in "_delayed"
 
-Let's assume that the angus-20230526T0051 data set meet this criteria. For user glider, the following directories should be created:
+For all of the data sets that meet this criteria, we need to create a list of data provider submitted NetCDF files that need to be QC'd by the DAC qc package.  The following shell script, run as user glider, creates these lists (one for each data set) that contains the list of files that have not been previously QC'd:
 
-    /home/glider/qc/datasets
+    /home/glider/qc/bin/build_deployment_qc_queue.sh
+
+Each list, provide there are files that need to be QC'd, is written to:
+
     /home/glider/qc/queue
 
-1. Write the names of all files that have the __user_qc.run="true" to angus-20230526T0051_qcd.txt:
+Full documentation on __build_deployment_qc_queue.sh__ can be viewed using:
 
-        > find /data/data/priv_erddap/rutgers/angus-20230526T0051 -maxdepth 1 -mindepth 1 \
-          -type f -exec getfattr -n user.qc_run '{}' 2>/dev/null \; | \
-          grep -v -e 'user.qc_run="true"' -e '^>' -e '^$' | \
-          awk '{print $3}' | sed 's|^|/|g' > ~/qc/datasets/angus-20230526T0051_qcd.txt
-
-2. Write the list of all files to angus-20230526T0051_all_files.txt:
-        > find /data/data/priv_erddap/rutgers/angus-20230526T0051 -type f | \
-          grep -v -e '.txt' -e '.json' -e '.xml' > ~/qc/datasets/angus-20230526T0051_all_files.txt
-
-3. Take the difference to get the list of files that need to be qc'd:
-        > diff angus-20230526T0051_all_files.txt angus-20230526T0051_qcd.txt | grep '^<' | awk '{print $2}' > ~/qc/queue/angus-20230526T0051.txt
+    > /home/glider/qc/bin/build_deployment_qc_queue.sh -h
 
 ## Catalog Description
 
