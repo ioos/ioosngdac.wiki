@@ -1,6 +1,8 @@
 > [Wiki](https://github.com/ioos/ioosngdac/wiki/DAC-Documentation) ▸ **Data Set Registration**
 
-Documentation and discussion of the data set registration process
+Documentation and discussion of the data set registration process. 
+
+New data providers must [register with the DAC](#user-registration) prior to submitting data sets.  Once registered, the guide below highlights the steps involved in submitting data sets to the IOOS Glider Data Assembly Center.
 
 # Contents
 
