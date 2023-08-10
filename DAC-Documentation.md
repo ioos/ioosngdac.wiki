@@ -2,6 +2,8 @@
 
 Documentation on the design and implementation of the U.S. IOOS National Glider Data Assembly Center.  This set of pages will be useful to both data providers and DAC administration team members.
 
+A concise overview on becoming a registered data provider, registering data sets and submitting data, please visit the [Data Set Registration](https://github.com/ioos/ioosngdac/wiki/Data-Set-Registration) section.
+
 # Contents
 
 - [Data Set Registration](https://github.com/ioos/ioosngdac/wiki/Data-Set-Registration)
