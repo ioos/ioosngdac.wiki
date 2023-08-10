@@ -21,17 +21,17 @@ A user account is required in order to submit real-time and delayed-mode data se
 
 A WMO id is required in order to release real-time glider profiles to the [Global Telecommunication System](https://community.wmo.int/activity-areas/global-telecommunication-system-gts).  WMO ids are used to uniquely identify a meteorological or oceanographic platform. Historically, WMO ids were assigned to a platform based on the WMO region in which they were originally deployed. Under the current rules, however, WMO ids that have previously been assigned to a glider for one deployment region can now be used regardless of the new deployment location. So, if a glider has been assigned a WMO id, it may continue to be used for that glider deployed anywhere in the world.
 
-WMO id assignment is now handles by the [OceanGliders Program](https://www.ocean-ops.org/board?t=oceangliders). WMO id requests should be sent to the [Glider DAC administration team](mailto:glider.dac.support@noaa.gov) with the following information:
+WMO id assignment is now handles by the [OceanGliders Program](https://www.ocean-ops.org/board?t=oceangliders). WMO id requests should be sent to the [Glider DAC administration team](mailto:glider.dac.support@noaa.gov). While all of the information below is not strictly required for a WMO id request, we strongly recommend providing as many items as possible. This information is used by [OceanGliders Program](https://www.ocean-ops.org/board?t=oceangliders) to ensure the data set is accurately described and updated in a timely manner.
 
-1. Glider call sign
-2. Glider serial number
-3. First and last name of the primary point of contact
-4. Email address of the primary point of contact
-5. Phone number of the primary point of contact
-6. Primary point of contact's institution
-7. First tentative deployment date
-8. Approximate location of the first deployment
-9. Program or project name under which the deployment will be funded
+1. Glider call sign: __*required*__
+2. Glider serial number: __*required*__
+3. First and last name of the primary point of contact: __*required*__
+4. Email address of the primary point of contact: __*required*__
+5. Phone number of the primary point of contact: __*required*__
+6. Primary point of contact's institution: __*required*__
+7. First tentative deployment date: __*recommended*__
+8. Approximate location of the first deployment __*recommended*__
+9. Program or project name under which the deployment will be funded __*required*__
 
 WMO id requests are typically fulfilled within 24 hours and, as a general rule, the request window should be within 7 - 10 days of the anticipated first deployment.
 
