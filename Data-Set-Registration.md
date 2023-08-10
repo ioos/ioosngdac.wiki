@@ -43,3 +43,4 @@ WMO id requests are typically fulfilled within 24 hours and, as a general rule, 
 
 # Track Data Set Status
 
+Data set status for both real-time and delayed mode glider data sets can be tracked on the [IOOS Glider Data Assembly Center's Data Set Status Page](https://gliders.ioos.us/status/).
