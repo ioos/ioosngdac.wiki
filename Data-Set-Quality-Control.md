@@ -153,7 +153,7 @@ The net result is an implicit syntax test which prevents non-conforming NetCDF f
 
 ### Location Test
 
-__STATUS: Under Development__
+__STATUS: Not Implemented__
 
 While it is assumed that accurate GPS positioning identifying the location of the observations is provided by the data providers, there are instances where obviously incorrect GPS positions are assigned to the observations. We are currently working to implement a coarse check of measured (not interpolated) GPS fixes fall within expected bounds (i.e.: not on land).
 
@@ -163,17 +163,17 @@ Currently, this test is implicitly applied using the same methods as outlined in
 
 #### Temperature
 
-__STATUS: Implemented__
+__STATUS: Not Implemented__
 
 Tests:
 |Name|Implemented|Variable|Description|
 |-----|---|------------------|---------------------|
-|flat_line    |__Yes__|qartod_temperature_flat_line_flag              |Invariant value|
-|gross_range    |__Yes__|qartod_temperature_gross_range_flag     |Data point exceeds sensor or operator-selected min/max|
-|rate_of_change    |__Yes__|qartod_temperature_rate_of_change_flag           |Excessive rise/fall test|
-|spike    |__Yes__|qartod_temperature_spike_flag              |Data point n-1 exceeds a selected threshold relative to adjacent data points|
-|climatology|Planned|qartod_temperature_climatology_flag|Test that data point falls within seasonal expectations. ___Need to define seasonal bounds___.|
-|aggregated    |__Yes__|qartod_temperature_primary_flag           |Aggregation of all above tests to signal overall quality of the observation|
+|flat_line    |__Planned__|qartod_temperature_flat_line_flag              |Invariant value|
+|gross_range    |__Planned__|qartod_temperature_gross_range_flag     |Data point exceeds sensor or operator-selected min/max|
+|rate_of_change    |__Planned__|qartod_temperature_rate_of_change_flag           |Excessive rise/fall test|
+|spike    |__Planned__|qartod_temperature_spike_flag              |Data point n-1 exceeds a selected threshold relative to adjacent data points|
+|climatology|__Planned__|qartod_temperature_climatology_flag|Test that data point falls within seasonal expectations. ___Need to define seasonal bounds___.|
+|aggregated    |__Planned__|qartod_temperature_primary_flag           |Aggregation of all above tests to signal overall quality of the observation|
 
 
 
